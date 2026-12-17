@@ -15,3 +15,7 @@ support is complete; until then, changes are listed under Unreleased.
   output, files over 50 MB, whitespace). Pull request labelling and Dependabot as in Phoenix
   Core.
 - README and CONTRIBUTING, including the experiment discipline.
+- Experiment record: `record/record.md` (run log, with the v0.3.0 validation runs added as
+  reconstructed entries), `record/testbed.md` (device and network inventory, benchmark
+  testbed) and `record/measurements.md` (every metric, its method, and the issue that makes
+  it measurable).
