@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  python:
+    name: Lint and test (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        # Oldest supported and current.
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+
+      - name: Ruff
+        run: ruff check --output-format=github .
+
+      - name: Pytest
+        run: pytest
+
+  hygiene:
+    name: Repo hygiene
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Check for tracked build output
+        run: |
+          tracked=$(git ls-files | grep -E '(^|/)(build|\.gradle|__pycache__|\.venv)/|\.(class|jar|pyc)$' \
+            | grep -v '/gradle/wrapper/gradle-wrapper\.jar$' || true)
+          if [ -n "$tracked" ]; then
+            echo "::error::Build output or binaries are tracked:"
+            echo "$tracked"
+            exit 1
+          fi
+
+      # Raw data stays under 50 MB per file; larger datasets go to release assets.
+      - name: Check file sizes
+        run: |
+          large=$(git ls-files -z | xargs -0 -r stat -c '%s %n' \
+            | awk '$1 > 50 * 1024 * 1024 { sub(/^[0-9]+ /, ""); print }')
+          if [ -n "$large" ]; then
+            echo "::error::Files over 50 MB are tracked (attach them to a release instead):"
+            echo "$large"
+            exit 1
+          fi
+
+      - name: Check whitespace
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: git -c core.whitespace=cr-at-eol diff --check "origin/${BASE_REF}...HEAD"
