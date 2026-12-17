@@ -1,0 +1,36 @@
+### Python ###
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+### Gradle (tracer/) ###
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+*.class
+
+### IDEs ###
+.idea/
+*.iml
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Local environment and secrets ###
+.env
+.env.*
+!.env.example
+*.local
+
+### Run scratch: copy finished runs into data/raw/<run-id>/ ###
+scratch/
+*.log
+!data/raw/**/*.log
