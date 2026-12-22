@@ -1,0 +1,13 @@
+[18:13:24] [LinuxNodeAgent] Phoenix Linux Node Agent v0.3.0 (MQTT/TLS, protocol v1)
+[18:13:24] [LinuxNodeAgent] Device id linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (broker user name and client id; stored in /home/alverok/.phoenix_linux_device_id)
+[18:13:24] [LinuxNodeAgent] Host arch: amd64, 16 CPU cores, 15685 MB RAM, Java 21.0.13.1
+[18:13:24] [LinuxNodeAgent] Trusting the broker CA CN=Phoenix MQTT CA (valid until Wed Jan 24 01:49:57 IST 2029)
+[18:13:24] [LinuxNodeAgent] Connecting to ssl://192.168.1.44:8883 as linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (TLS)...
+[18:13:24] [LinuxNodeAgent] Connected to the broker.
+[18:13:24] [LinuxNodeAgent] Registering with Phoenix Core (request 0bf583ac)...
+[18:13:24] [LinuxNodeAgent] Task task-006 (attempt id 3a4b2e7f) arrived before the registration answer; it waits for it.
+[18:13:24] [LinuxNodeAgent] Task task-007 (attempt id f4da4002) arrived before the registration answer; it waits for it.
+[18:13:24] [LinuxNodeAgent] Phoenix Core cancelled task task-006 (attempt id 3a4b2e7f, node_offline).
+[18:13:24] [LinuxNodeAgent] Phoenix Core cancelled task task-007 (attempt id f4da4002, node_offline).
+[18:13:24] [LinuxNodeAgent] Phoenix Core refused the registration: enrollment_rejected
+[18:13:24] [LinuxNodeAgent] Giving up: Phoenix Core refused the registration: enrollment_rejected
