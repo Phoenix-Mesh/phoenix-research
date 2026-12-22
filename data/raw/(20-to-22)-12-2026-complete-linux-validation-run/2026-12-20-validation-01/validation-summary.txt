@@ -1,0 +1,136 @@
+PHOENIX — DECEMBER 20 VALIDATION SUMMARY
+
+Run: 2026-12-20-validation-01
+Overall assessment: PARTIAL PASS
+
+1. SUCCESSFUL WORKLOAD EXECUTION
+
+Linux agent successfully registered with Phoenix Core over TLS.
+
+Agent device ID:
+linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478
+
+Core node ID:
+a393dc99-709c-41c6-beec-f241e41b46d3
+
+Tasks 001–004 completed successfully using the Monte Carlo workload (2,000,000 samples each).
+
+Results:
+- task-001: SUCCESS — Pi estimate 3.142222
+- task-002: SUCCESS — Pi estimate 3.140436
+- task-003: SUCCESS — Pi estimate 3.144034
+- task-004: SUCCESS — Pi estimate 3.141656
+
+2. EXECUTION TIMEOUT AND CANCELLATION — TASK-005
+
+The agent was launched with --validation-hold 30.
+
+The Core execution timeout was approximately 12 seconds.
+
+All three attempts:
+- Were received by the Linux agent.
+- Entered the deliberate 30-second validation hold.
+- Timed out at the Core.
+- Were cancelled by Phoenix Core.
+- Were stopped by the agent without sending a result.
+
+Final outcome:
+FAILED — EXECUTION_TIMEOUT
+
+This validates timeout enforcement, cancellation handling, and retry behavior under deliberate fault injection.
+
+Important: This does NOT demonstrate that the Monte Carlo workload was too slow. The validation hold deliberately exceeded the Core timeout.
+
+3. TASK-006 — DELIBERATE AGENT PROCESS TERMINATION
+
+The agent received task-006 and entered the 30-second validation hold. The operator deliberately terminated the agent process using kill -9 (SIGKILL) during this hold.
+
+Core-side events confirm:
+- Attempt dispatched, acknowledged, and started.
+- Attempt failed with EXECUTION_TIMEOUT.
+- Node transitioned ONLINE → DEGRADED.
+- Node subsequently transitioned DEGRADED → OFFLINE after approximately 60 seconds without a heartbeat.
+- Task finished with NO_ELIGIBLE_NODE.
+
+The agent process was forcibly terminated; this was an intentional fault-injection action, not an unexplained agent crash.
+
+The test demonstrates Core-side timeout and node-health handling following forced agent-process termination. It does NOT demonstrate graceful agent-side cancellation handling.
+
+4. NODE HEALTH AND RECOVERY
+
+Core recorded heartbeat-related node transitions:
+- ONLINE → DEGRADED
+- DEGRADED → OFFLINE
+- OFFLINE → ONLINE after heartbeat recovery
+
+During task-005, timeout failures caused DEGRADED transitions, followed by recovery to ONLINE when heartbeats resumed.
+
+The same node was selected again after recovery, indicating that heartbeat recovery restored its eligibility despite previous execution timeouts.
+
+This is an architectural observation: communication liveness does not necessarily establish workload health.
+
+5. NEGATIVE SECURITY TESTS
+
+Four negative tests were performed:
+
+- 02a-wrong-password.log:
+  MQTT broker rejected incorrect device credentials.
+
+- 02b-other-ca.log:
+  TLS rejected the broker certificate because the client trusted a different CA.
+
+- 02c-wrong-host.log:
+  TLS rejected the broker certificate due to hostname/IP identity mismatch.
+
+- 02d-wrong-token.log:
+  TLS/MQTT connection succeeded, but Phoenix Core rejected application-level registration with enrollment_rejected.
+
+All four tests failed closed.
+
+Additional observation:
+The wrong-token test received task messages before the registration rejection response. Core subsequently cancelled those tasks with node_offline.
+
+This may warrant a separate investigation into persistent MQTT sessions or queued messages. The exact cause is not established by this evidence.
+
+6. OVERALL RESULTS
+
+DEMONSTRATED:
+- TLS connectivity and successful Linux-agent registration.
+- Successful execution of four Monte Carlo tasks.
+- MQTT username/password authentication rejection.
+- TLS certificate-chain verification.
+- TLS hostname verification.
+- Application-level enrollment rejection.
+- Core execution-timeout enforcement.
+- Agent-side cancellation handling for task-005.
+- Retry behavior after repeated timeouts.
+- Node health transitions and heartbeat-based recovery.
+
+INCONCLUSIVE:
+- Graceful agent-side cancellation handling for task-006.
+- Exact cause of task messages appearing before wrong-token registration rejection.
+
+NOT DEMONSTRATED:
+- Actual Monte Carlo workload exceeding the execution timeout.
+- A genuine device-performance failure in task-005.
+- Graceful cancellation behavior in task-006; the process was deliberately terminated with SIGKILL.
+
+7. RECOMMENDED FOLLOW-UP
+
+Preserve this evidence run unchanged.
+
+For subsequent validation:
+- Run a normal workload without validation hold to establish baseline execution.
+- Perform a separate cancellation test with sufficient agent-log capture to observe the cancellation response.
+- Keep crash-reconciliation testing separate from timeout testing.
+- Record the configured Core timeout and validation-hold duration for every run.
+
+FINAL VERDICT
+
+December 20: PARTIAL PASS.
+
+The run demonstrates secure connection and enrollment checks, successful Linux-agent workload execution, timeout enforcement, cancellation handling, retry behavior, and node-health monitoring.
+
+Task-006's forced agent-process termination with SIGKILL and subsequent Core-side failure are confirmed. Graceful agent-side cancellation behavior was not tested by this forced-termination action.
+
+The deliberate 30-second validation hold must be documented so that timeout failures are not misrepresented as workload-performance failures.

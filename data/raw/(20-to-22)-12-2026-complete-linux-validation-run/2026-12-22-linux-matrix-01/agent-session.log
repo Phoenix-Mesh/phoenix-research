@@ -1,0 +1,156 @@
+[02:07:01] [LinuxNodeAgent] Phoenix Linux Node Agent v0.3.0 (MQTT/TLS, protocol v1)
+[02:07:01] [LinuxNodeAgent] Device id linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (broker user name and client id; stored in /home/alverok/.phoenix_linux_device_id)
+[02:07:01] [LinuxNodeAgent] Host arch: amd64, 16 CPU cores, 15685 MB RAM, Java 21.0.13.1
+[02:07:01] [LinuxNodeAgent] Trusting the broker CA CN=Phoenix MQTT CA (valid until Wed Jan 24 01:49:57 IST 2029)
+[02:07:01] [LinuxNodeAgent] Connecting to ssl://192.168.1.44:8883 as linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (TLS)...
+[02:07:02] [LinuxNodeAgent] Connected to the broker.
+[02:07:02] [LinuxNodeAgent] Registering with Phoenix Core (request 9ae5f510)...
+[02:07:02] [LinuxNodeAgent] Phoenix Core cancelled task task-004 (attempt id 5ef5cff3, node_offline).
+[02:07:02] [LinuxNodeAgent] Registered with Phoenix Core: node 369bd247-32cb-496e-8053-0d5b2aee1cd2 (device linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478, registration round trip 39.6 ms, heartbeat every 5 s).
+[02:07:02] [LinuxNodeAgent] Heartbeat sent: cpu=10.4% freeRam=9364MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:07] [LinuxNodeAgent] Heartbeat sent: cpu=3.7% freeRam=9363MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:12] [LinuxNodeAgent] Heartbeat sent: cpu=2.3% freeRam=9368MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:17] [LinuxNodeAgent] Heartbeat sent: cpu=1.9% freeRam=9369MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:22] [LinuxNodeAgent] Heartbeat sent: cpu=2.1% freeRam=9366MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:27] [LinuxNodeAgent] Heartbeat sent: cpu=6.4% freeRam=9369MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:32] [LinuxNodeAgent] Heartbeat sent: cpu=2.7% freeRam=9367MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:37] [LinuxNodeAgent] Heartbeat sent: cpu=4.0% freeRam=9366MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:42] [LinuxNodeAgent] Heartbeat sent: cpu=5.3% freeRam=10495MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:47] [LinuxNodeAgent] Heartbeat sent: cpu=1.4% freeRam=10495MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:52] [LinuxNodeAgent] Heartbeat sent: cpu=2.4% freeRam=10495MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:07:57] [LinuxNodeAgent] Heartbeat sent: cpu=5.5% freeRam=10478MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:02] [LinuxNodeAgent] Heartbeat sent: cpu=4.1% freeRam=10481MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:07] [LinuxNodeAgent] Heartbeat sent: cpu=1.0% freeRam=10495MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:12] [LinuxNodeAgent] Heartbeat sent: cpu=1.7% freeRam=10500MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:14] [LinuxNodeAgent] Received task task-001 (attempt 1, id fd856646), executing Monte-Carlo (samples=2000000)...
+[02:08:14] [LinuxNodeAgent] Task task-001 done: Computed Monte-Carlo pi ~= 3.141624 (19ms)
+[02:08:17] [LinuxNodeAgent] Heartbeat sent: cpu=2.5% freeRam=10505MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:22] [LinuxNodeAgent] Heartbeat sent: cpu=3.3% freeRam=10516MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:27] [LinuxNodeAgent] Heartbeat sent: cpu=7.3% freeRam=10521MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:32] [LinuxNodeAgent] Heartbeat sent: cpu=7.2% freeRam=10299MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:37] [LinuxNodeAgent] Heartbeat sent: cpu=8.4% freeRam=10459MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:42] [LinuxNodeAgent] Heartbeat sent: cpu=3.2% freeRam=10508MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:47] [LinuxNodeAgent] Heartbeat sent: cpu=4.7% freeRam=10530MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:52] [LinuxNodeAgent] Heartbeat sent: cpu=3.0% freeRam=10550MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:08:57] [LinuxNodeAgent] Heartbeat sent: cpu=5.4% freeRam=10444MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:02] [LinuxNodeAgent] Heartbeat sent: cpu=6.4% freeRam=10493MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:07] [LinuxNodeAgent] Heartbeat sent: cpu=1.4% freeRam=10488MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:12] [LinuxNodeAgent] Heartbeat sent: cpu=3.7% freeRam=10460MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:17] [LinuxNodeAgent] Heartbeat sent: cpu=4.8% freeRam=10573MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:22] [LinuxNodeAgent] Heartbeat sent: cpu=6.3% freeRam=10530MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:27] [LinuxNodeAgent] Heartbeat sent: cpu=3.4% freeRam=10534MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:29] [LinuxNodeAgent] Duplicate delivery of task task-001 (attempt id fd856646): result sent again, not executed twice.
+[02:09:29] [LinuxNodeAgent] Phoenix Core cancelled task task-001 (attempt id fd856646, stale_attempt).
+[02:09:32] [LinuxNodeAgent] Heartbeat sent: cpu=2.6% freeRam=10518MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:37] [LinuxNodeAgent] Heartbeat sent: cpu=2.6% freeRam=10524MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:42] [LinuxNodeAgent] Heartbeat sent: cpu=3.9% freeRam=10546MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:47] [LinuxNodeAgent] Heartbeat sent: cpu=6.1% freeRam=10402MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:52] [LinuxNodeAgent] Heartbeat sent: cpu=7.2% freeRam=10483MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:09:57] [LinuxNodeAgent] Heartbeat sent: cpu=2.2% freeRam=10491MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:02] [LinuxNodeAgent] Heartbeat sent: cpu=3.4% freeRam=10539MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:07] [LinuxNodeAgent] Heartbeat sent: cpu=3.0% freeRam=10527MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:12] [LinuxNodeAgent] Heartbeat sent: cpu=5.5% freeRam=10443MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:17] [LinuxNodeAgent] Heartbeat sent: cpu=3.4% freeRam=10501MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:22] [LinuxNodeAgent] Heartbeat sent: cpu=4.8% freeRam=10505MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:27] [LinuxNodeAgent] Heartbeat sent: cpu=3.3% freeRam=10532MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:32] [LinuxNodeAgent] Heartbeat sent: cpu=5.7% freeRam=10499MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:37] [LinuxNodeAgent] Heartbeat sent: cpu=5.7% freeRam=10473MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:42] [LinuxNodeAgent] Heartbeat sent: cpu=2.5% freeRam=10471MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:47] [LinuxNodeAgent] Heartbeat sent: cpu=2.3% freeRam=10454MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:52] [LinuxNodeAgent] Heartbeat sent: cpu=2.3% freeRam=10456MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:10:57] [LinuxNodeAgent] Heartbeat sent: cpu=4.1% freeRam=10444MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:02] [LinuxNodeAgent] Heartbeat sent: cpu=1.5% freeRam=10460MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:07] [LinuxNodeAgent] Heartbeat sent: cpu=4.8% freeRam=10439MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:12] [LinuxNodeAgent] Heartbeat sent: cpu=2.3% freeRam=10423MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:17] [LinuxNodeAgent] Heartbeat sent: cpu=3.1% freeRam=10427MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:18] [LinuxNodeAgent] Received task task-002 (attempt 1, id 53f67054), executing Monte-Carlo (samples=2000000)...
+[02:11:18] [LinuxNodeAgent] Task task-002 done: Computed Monte-Carlo pi ~= 3.140992 (19ms)
+[02:11:22] [LinuxNodeAgent] Heartbeat sent: cpu=2.6% freeRam=10428MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:27] [LinuxNodeAgent] Heartbeat sent: cpu=3.7% freeRam=10404MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:32] [LinuxNodeAgent] Heartbeat sent: cpu=8.8% freeRam=10340MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:37] [LinuxNodeAgent] Heartbeat sent: cpu=5.9% freeRam=10212MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:42] [LinuxNodeAgent] Heartbeat sent: cpu=6.1% freeRam=10314MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:47] [LinuxNodeAgent] Heartbeat sent: cpu=3.6% freeRam=10334MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:52] [LinuxNodeAgent] Heartbeat sent: cpu=4.0% freeRam=10335MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:11:57] [LinuxNodeAgent] Heartbeat sent: cpu=2.1% freeRam=10335MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:02] [LinuxNodeAgent] Heartbeat sent: cpu=3.9% freeRam=10300MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:07] [LinuxNodeAgent] Heartbeat sent: cpu=5.8% freeRam=10288MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:12] [LinuxNodeAgent] Heartbeat sent: cpu=4.2% freeRam=10410MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:17] [LinuxNodeAgent] Heartbeat sent: cpu=5.0% freeRam=10391MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:22] [LinuxNodeAgent] Heartbeat sent: cpu=6.6% freeRam=10341MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:27] [LinuxNodeAgent] Heartbeat sent: cpu=3.4% freeRam=10413MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:32] [LinuxNodeAgent] Heartbeat sent: cpu=2.8% freeRam=10416MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:37] [LinuxNodeAgent] Heartbeat sent: cpu=6.7% freeRam=10255MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:42] [LinuxNodeAgent] Heartbeat sent: cpu=7.1% freeRam=10268MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:47] [LinuxNodeAgent] Heartbeat sent: cpu=2.1% freeRam=10284MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:52] [LinuxNodeAgent] Heartbeat sent: cpu=4.6% freeRam=10297MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:12:57] [LinuxNodeAgent] Heartbeat sent: cpu=6.1% freeRam=10246MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:02] [LinuxNodeAgent] Heartbeat sent: cpu=3.5% freeRam=10293MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:07] [LinuxNodeAgent] Heartbeat sent: cpu=5.1% freeRam=10281MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:12] [LinuxNodeAgent] Heartbeat sent: cpu=5.2% freeRam=10276MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:17] [LinuxNodeAgent] Heartbeat sent: cpu=2.1% freeRam=10380MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:22] [LinuxNodeAgent] Heartbeat sent: cpu=1.3% freeRam=10390MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:27] [LinuxNodeAgent] Heartbeat sent: cpu=7.2% freeRam=10286MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:32] [LinuxNodeAgent] Heartbeat sent: cpu=4.6% freeRam=10269MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:37] [LinuxNodeAgent] Heartbeat sent: cpu=5.6% freeRam=10218MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:42] [LinuxNodeAgent] Heartbeat sent: cpu=2.7% freeRam=10221MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:47] [LinuxNodeAgent] Heartbeat sent: cpu=1.9% freeRam=10235MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:52] [LinuxNodeAgent] Heartbeat sent: cpu=2.5% freeRam=10311MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:13:57] [LinuxNodeAgent] Heartbeat sent: cpu=2.0% freeRam=10294MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:02] [LinuxNodeAgent] Heartbeat sent: cpu=1.7% freeRam=10308MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:07] [LinuxNodeAgent] Heartbeat sent: cpu=2.2% freeRam=10339MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:12] [LinuxNodeAgent] Heartbeat sent: cpu=1.5% freeRam=10351MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:17] [LinuxNodeAgent] Heartbeat sent: cpu=1.2% freeRam=10353MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:22] [LinuxNodeAgent] Heartbeat sent: cpu=1.7% freeRam=10349MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:27] [LinuxNodeAgent] Heartbeat sent: cpu=6.5% freeRam=10318MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:32] [LinuxNodeAgent] Heartbeat sent: cpu=2.8% freeRam=10295MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:37] [LinuxNodeAgent] Heartbeat sent: cpu=1.9% freeRam=10273MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:42] [LinuxNodeAgent] Heartbeat sent: cpu=1.7% freeRam=10277MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:47] [LinuxNodeAgent] Heartbeat sent: cpu=1.7% freeRam=10283MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:52] [LinuxNodeAgent] Heartbeat sent: cpu=2.7% freeRam=10285MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:14:57] [LinuxNodeAgent] Heartbeat sent: cpu=1.7% freeRam=10281MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:02] [LinuxNodeAgent] Heartbeat sent: cpu=2.0% freeRam=10292MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:07] [LinuxNodeAgent] Heartbeat sent: cpu=3.4% freeRam=10287MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:12] [LinuxNodeAgent] Heartbeat sent: cpu=3.1% freeRam=10297MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:17] [LinuxNodeAgent] Heartbeat sent: cpu=3.0% freeRam=10277MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:22] [LinuxNodeAgent] Heartbeat sent: cpu=2.9% freeRam=10288MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:27] [LinuxNodeAgent] Heartbeat sent: cpu=6.3% freeRam=10293MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:32] [LinuxNodeAgent] Heartbeat sent: cpu=2.3% freeRam=10301MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:37] [LinuxNodeAgent] Heartbeat sent: cpu=4.6% freeRam=10302MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:42] [LinuxNodeAgent] Heartbeat sent: cpu=5.6% freeRam=10291MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:47] [LinuxNodeAgent] Heartbeat sent: cpu=2.9% freeRam=10287MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:52] [LinuxNodeAgent] Heartbeat sent: cpu=1.6% freeRam=10289MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:15:57] [LinuxNodeAgent] Heartbeat sent: cpu=1.4% freeRam=10291MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:02] [LinuxNodeAgent] Heartbeat sent: cpu=3.7% freeRam=10293MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:07] [LinuxNodeAgent] Heartbeat sent: cpu=1.6% freeRam=10291MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:12] [LinuxNodeAgent] Heartbeat sent: cpu=3.5% freeRam=10291MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:17] [LinuxNodeAgent] Heartbeat sent: cpu=5.1% freeRam=10290MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:22] [LinuxNodeAgent] Heartbeat sent: cpu=5.7% freeRam=10273MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:27] [LinuxNodeAgent] Heartbeat sent: cpu=2.7% freeRam=10269MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:32] [LinuxNodeAgent] Heartbeat sent: cpu=2.6% freeRam=10276MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:37] [LinuxNodeAgent] Heartbeat sent: cpu=2.4% freeRam=10275MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:42] [LinuxNodeAgent] Heartbeat sent: cpu=3.1% freeRam=10275MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:47] [LinuxNodeAgent] Heartbeat sent: cpu=2.6% freeRam=10279MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:52] [LinuxNodeAgent] Heartbeat sent: cpu=3.2% freeRam=10234MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:16:57] [LinuxNodeAgent] Heartbeat sent: cpu=3.9% freeRam=10234MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:02] [LinuxNodeAgent] Heartbeat sent: cpu=6.7% freeRam=10234MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:07] [LinuxNodeAgent] Heartbeat sent: cpu=4.1% freeRam=10232MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:12] [LinuxNodeAgent] Heartbeat sent: cpu=2.9% freeRam=10245MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:17] [LinuxNodeAgent] Heartbeat sent: cpu=6.1% freeRam=10245MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:22] [LinuxNodeAgent] Heartbeat sent: cpu=4.1% freeRam=10244MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:27] [LinuxNodeAgent] Heartbeat sent: cpu=3.6% freeRam=10249MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:32] [LinuxNodeAgent] Heartbeat sent: cpu=1.6% freeRam=10244MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:37] [LinuxNodeAgent] Heartbeat sent: cpu=2.4% freeRam=10248MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:42] [LinuxNodeAgent] Heartbeat sent: cpu=3.0% freeRam=10248MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:47] [LinuxNodeAgent] Heartbeat sent: cpu=3.8% freeRam=10252MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:52] [LinuxNodeAgent] Heartbeat sent: cpu=6.8% freeRam=10255MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:17:57] [LinuxNodeAgent] Heartbeat sent: cpu=2.8% freeRam=10265MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:02] [LinuxNodeAgent] Heartbeat sent: cpu=2.8% freeRam=10260MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:07] [LinuxNodeAgent] Heartbeat sent: cpu=3.4% freeRam=10266MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:12] [LinuxNodeAgent] Heartbeat sent: cpu=3.6% freeRam=10274MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:17] [LinuxNodeAgent] Heartbeat sent: cpu=3.0% freeRam=10278MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:22] [LinuxNodeAgent] Heartbeat sent: cpu=6.9% freeRam=10272MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:27] [LinuxNodeAgent] Heartbeat sent: cpu=2.4% freeRam=10269MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:32] [LinuxNodeAgent] Heartbeat sent: cpu=1.4% freeRam=10267MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:37] [LinuxNodeAgent] Heartbeat sent: cpu=2.6% freeRam=10275MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5
+[02:18:42] [LinuxNodeAgent] Heartbeat sent: cpu=3.7% freeRam=10278MB activeTasks=0 queued=0 rtt=39.6ms energy=4.5

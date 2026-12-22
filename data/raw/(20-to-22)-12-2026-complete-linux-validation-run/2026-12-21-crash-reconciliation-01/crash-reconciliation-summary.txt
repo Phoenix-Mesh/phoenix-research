@@ -1,0 +1,10 @@
+PHOENIX — CRASH RECONCILIATION VALIDATION
+Run ID: 2026-12-21-crash-reconciliation-01
+Core timeout: 180 seconds
+Original node: 59643987-a613-4308-8fee-fcd615d6eb01
+Replacement node: ae1aa079-facc-4ac9-967f-2cb5f0975334
+Task: task-004
+Attempt 1: ABANDONED / FAILED / NODE_OFFLINE
+Attempt 2: COMPLETED / SUCCESS / NONE
+Final task status: SUCCESS
+Conclusion: PASS — failure detection, in-flight reconciliation, re-placement, and recovery demonstrated.

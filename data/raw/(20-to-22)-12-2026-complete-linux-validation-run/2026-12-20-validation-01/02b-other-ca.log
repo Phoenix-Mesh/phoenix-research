@@ -1,0 +1,7 @@
+[18:08:54] [LinuxNodeAgent] Phoenix Linux Node Agent v0.3.0 (MQTT/TLS, protocol v1)
+[18:08:54] [LinuxNodeAgent] Device id linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (broker user name and client id; stored in /home/alverok/.phoenix_linux_device_id)
+[18:08:54] [LinuxNodeAgent] Host arch: amd64, 16 CPU cores, 15685 MB RAM, Java 21.0.13.1
+[18:08:54] [LinuxNodeAgent] Trusting the broker CA CN=not-phoenix-ca (valid until Mon Dec 21 18:08:41 IST 2026)
+[18:08:54] [LinuxNodeAgent] Connecting to ssl://192.168.1.44:8883 as linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (TLS)...
+[18:08:54] [LinuxNodeAgent] Could not connect to the broker: TLS failed: the broker certificate is not trusted (check the CA file)
+[18:08:54] [LinuxNodeAgent] Giving up: Could not connect to the broker: TLS failed: the broker certificate is not trusted (check the CA file)
