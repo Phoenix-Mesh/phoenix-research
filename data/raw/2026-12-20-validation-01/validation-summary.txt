@@ -41,9 +41,9 @@ This validates timeout enforcement, cancellation handling, and retry behavior un
 
 Important: This does NOT demonstrate that the Monte Carlo workload was too slow. The validation hold deliberately exceeded the Core timeout.
 
-3. TASK-006 — DELIBERATE AGENT PROCESS TERMINATION
+3. TASK-006 — INCONCLUSIVE AGENT-SIDE TERMINATION
 
-The agent received task-006 and entered the 30-second validation hold. The operator deliberately terminated the agent process using kill -9 (SIGKILL) during this hold.
+The agent received task-006 and entered the 30-second validation hold.
 
 Core-side events confirm:
 - Attempt dispatched, acknowledged, and started.
@@ -52,9 +52,11 @@ Core-side events confirm:
 - Node subsequently transitioned DEGRADED → OFFLINE after approximately 60 seconds without a heartbeat.
 - Task finished with NO_ELIGIBLE_NODE.
 
-The agent process was forcibly terminated; this was an intentional fault-injection action, not an unexplained agent crash.
+The captured agent log ends immediately after task-006 entered the validation hold.
 
-The test demonstrates Core-side timeout and node-health handling following forced agent-process termination. It does NOT demonstrate graceful agent-side cancellation handling.
+Therefore, the agent-side cancellation response or termination is NOT confirmed.
+
+Do not interpret this as proof that cancellation failed, that the agent crashed, or that the physical device went offline.
 
 4. NODE HEALTH AND RECOVERY
 
@@ -107,13 +109,13 @@ DEMONSTRATED:
 - Node health transitions and heartbeat-based recovery.
 
 INCONCLUSIVE:
-- Graceful agent-side cancellation handling for task-006.
+- Agent-side cancellation/termination for task-006.
 - Exact cause of task messages appearing before wrong-token registration rejection.
 
 NOT DEMONSTRATED:
 - Actual Monte Carlo workload exceeding the execution timeout.
 - A genuine device-performance failure in task-005.
-- Graceful cancellation behavior in task-006; the process was deliberately terminated with SIGKILL.
+- An agent crash or failed cancellation in task-006.
 
 7. RECOMMENDED FOLLOW-UP
 
@@ -131,6 +133,6 @@ December 20: PARTIAL PASS.
 
 The run demonstrates secure connection and enrollment checks, successful Linux-agent workload execution, timeout enforcement, cancellation handling, retry behavior, and node-health monitoring.
 
-Task-006's forced agent-process termination with SIGKILL and subsequent Core-side failure are confirmed. Graceful agent-side cancellation behavior was not tested by this forced-termination action.
+Task-006's Core-side failure is confirmed, but its agent-side termination outcome remains inconclusive.
 
 The deliberate 30-second validation hold must be documented so that timeout failures are not misrepresented as workload-performance failures.
