@@ -1,0 +1,715 @@
+2026-12-23T16:39:05+05:30 arch mosquitto[300913]: 1798024145: New connection from 192.168.1.1:41294 on port 8883.
+2026-12-23T16:39:05+05:30 arch mosquitto[300913]: 1798024145: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:39:05+05:30 arch mosquitto[300913]: 1798024145: Client 192.168.1.1 [192.168.1.1:41294] disconnected: Protocol error.
+2026-12-23T16:39:30+05:30 arch mosquitto[300913]: 1798024170: New connection from 192.168.1.1:41414 on port 8883.
+2026-12-23T16:39:30+05:30 arch mosquitto[300913]: 1798024170: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:39:30+05:30 arch mosquitto[300913]: 1798024170: Client 192.168.1.1 [192.168.1.1:41414] disconnected: Protocol error.
+2026-12-23T16:39:41+05:30 arch mosquitto[300913]: 1798024181: New connection from 127.0.0.1:36222 on port 1883.
+2026-12-23T16:39:41+05:30 arch mosquitto[300913]: 1798024181: Client phoenix-core [127.0.0.1:41422] disconnected: session taken over.
+2026-12-23T16:39:41+05:30 arch mosquitto[300913]: 1798024181: New client connected from 127.0.0.1:36222 as phoenix-core (p4, c0, k30, u'phoenix-core').
+2026-12-23T16:40:05+05:30 arch mosquitto[300913]: 1798024205: New connection from 192.168.1.1:41546 on port 8883.
+2026-12-23T16:40:05+05:30 arch mosquitto[300913]: 1798024205: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:40:05+05:30 arch mosquitto[300913]: 1798024205: Client 192.168.1.1 [192.168.1.1:41546] disconnected: Protocol error.
+2026-12-23T16:40:20+05:30 arch mosquitto[300913]: 1798024220: New connection from 192.168.1.1:41678 on port 8883.
+2026-12-23T16:40:20+05:30 arch mosquitto[300913]: 1798024220: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:40:20+05:30 arch mosquitto[300913]: 1798024220: Client 192.168.1.1 [192.168.1.1:41678] disconnected: Protocol error.
+2026-12-23T16:40:35+05:30 arch mosquitto[300913]: 1798024235: New connection from 192.168.1.1:41810 on port 8883.
+2026-12-23T16:40:35+05:30 arch mosquitto[300913]: 1798024235: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:40:35+05:30 arch mosquitto[300913]: 1798024235: Client 192.168.1.1 [192.168.1.1:41810] disconnected: Protocol error.
+2026-12-23T16:41:00+05:30 arch mosquitto[300913]: 1798024260: New connection from 192.168.1.1:41942 on port 8883.
+2026-12-23T16:41:00+05:30 arch mosquitto[300913]: 1798024260: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:41:00+05:30 arch mosquitto[300913]: 1798024260: Client 192.168.1.1 [192.168.1.1:41942] disconnected: Protocol error.
+2026-12-23T16:41:25+05:30 arch mosquitto[300913]: 1798024285: New connection from 192.168.1.1:42074 on port 8883.
+2026-12-23T16:41:25+05:30 arch mosquitto[300913]: 1798024285: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:41:25+05:30 arch mosquitto[300913]: 1798024285: Client 192.168.1.1 [192.168.1.1:42074] disconnected: Protocol error.
+2026-12-23T16:41:40+05:30 arch mosquitto[300913]: 1798024300: New connection from 192.168.1.1:42206 on port 8883.
+2026-12-23T16:41:40+05:30 arch mosquitto[300913]: 1798024300: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:41:40+05:30 arch mosquitto[300913]: 1798024300: Client 192.168.1.1 [192.168.1.1:42206] disconnected: Protocol error.
+2026-12-23T16:42:03+05:30 arch mosquitto[300913]: 1798024323: New connection from 192.168.1.1:42338 on port 8883.
+2026-12-23T16:42:04+05:30 arch mosquitto[300913]: 1798024324: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:42:04+05:30 arch mosquitto[300913]: 1798024324: Client 192.168.1.1 [192.168.1.1:42338] disconnected: Protocol error.
+2026-12-23T16:42:18+05:30 arch mosquitto[300913]: 1798024338: New connection from 192.168.1.1:42470 on port 8883.
+2026-12-23T16:42:19+05:30 arch mosquitto[300913]: 1798024339: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:42:19+05:30 arch mosquitto[300913]: 1798024339: Client 192.168.1.1 [192.168.1.1:42470] disconnected: Protocol error.
+2026-12-23T16:42:24+05:30 arch mosquitto[300913]: 1798024344: New connection from 192.168.1.43:47418 on port 8883.
+2026-12-23T16:42:25+05:30 arch mosquitto[300913]: 1798024345: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:47418] disconnected: not authorised.
+2026-12-23T16:42:43+05:30 arch mosquitto[300913]: 1798024363: New connection from 192.168.1.1:42602 on port 8883.
+2026-12-23T16:42:43+05:30 arch mosquitto[300913]: 1798024363: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:42:43+05:30 arch mosquitto[300913]: 1798024363: Client 192.168.1.1 [192.168.1.1:42602] disconnected: Protocol error.
+2026-12-23T16:43:09+05:30 arch mosquitto[300913]: 1798024389: New connection from 192.168.1.1:42734 on port 8883.
+2026-12-23T16:43:09+05:30 arch mosquitto[300913]: 1798024389: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:43:09+05:30 arch mosquitto[300913]: 1798024389: Client 192.168.1.1 [192.168.1.1:42734] disconnected: Protocol error.
+2026-12-23T16:43:24+05:30 arch mosquitto[300913]: 1798024404: New connection from 192.168.1.1:42866 on port 8883.
+2026-12-23T16:43:24+05:30 arch mosquitto[300913]: 1798024404: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:43:24+05:30 arch mosquitto[300913]: 1798024404: Client 192.168.1.1 [192.168.1.1:42866] disconnected: Protocol error.
+2026-12-23T16:43:59+05:30 arch mosquitto[300913]: 1798024439: New connection from 192.168.1.1:42998 on port 8883.
+2026-12-23T16:43:59+05:30 arch mosquitto[300913]: 1798024439: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:43:59+05:30 arch mosquitto[300913]: 1798024439: Client 192.168.1.1 [192.168.1.1:42998] disconnected: Protocol error.
+2026-12-23T16:44:14+05:30 arch mosquitto[300913]: 1798024454: New connection from 192.168.1.1:43130 on port 8883.
+2026-12-23T16:44:14+05:30 arch mosquitto[300913]: 1798024454: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:44:14+05:30 arch mosquitto[300913]: 1798024454: Client 192.168.1.1 [192.168.1.1:43130] disconnected: Protocol error.
+2026-12-23T16:44:29+05:30 arch mosquitto[300913]: 1798024469: New connection from 192.168.1.1:43262 on port 8883.
+2026-12-23T16:44:29+05:30 arch mosquitto[300913]: 1798024469: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:44:29+05:30 arch mosquitto[300913]: 1798024469: Client 192.168.1.1 [192.168.1.1:43262] disconnected: Protocol error.
+2026-12-23T16:44:55+05:30 arch mosquitto[300913]: 1798024495: New connection from 192.168.1.1:43394 on port 8883.
+2026-12-23T16:44:55+05:30 arch mosquitto[300913]: 1798024495: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:44:55+05:30 arch mosquitto[300913]: 1798024495: Client 192.168.1.1 [192.168.1.1:43394] disconnected: Protocol error.
+2026-12-23T16:45:20+05:30 arch mosquitto[300913]: 1798024520: New connection from 192.168.1.1:43526 on port 8883.
+2026-12-23T16:45:20+05:30 arch mosquitto[300913]: 1798024520: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:45:20+05:30 arch mosquitto[300913]: 1798024520: Client 192.168.1.1 [192.168.1.1:43526] disconnected: Protocol error.
+2026-12-23T16:45:35+05:30 arch mosquitto[300913]: 1798024535: New connection from 192.168.1.1:43658 on port 8883.
+2026-12-23T16:45:35+05:30 arch mosquitto[300913]: 1798024535: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:45:35+05:30 arch mosquitto[300913]: 1798024535: Client 192.168.1.1 [192.168.1.1:43658] disconnected: Protocol error.
+2026-12-23T16:45:39+05:30 arch mosquitto[300913]: 1798024539: New connection from 192.168.1.43:37044 on port 8883.
+2026-12-23T16:45:39+05:30 arch mosquitto[300913]: 1798024539: OpenSSL Error while trying to get the error[0]: error:0A000416:SSL routines::tls alert certificate unknown
+2026-12-23T16:45:39+05:30 arch mosquitto[300913]: 1798024539: Client 192.168.1.43 [192.168.1.43:37044] disconnected: Protocol error.
+2026-12-23T16:46:00+05:30 arch mosquitto[300913]: 1798024560: New connection from 192.168.1.1:43790 on port 8883.
+2026-12-23T16:46:00+05:30 arch mosquitto[300913]: 1798024560: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:46:00+05:30 arch mosquitto[300913]: 1798024560: Client 192.168.1.1 [192.168.1.1:43790] disconnected: Protocol error.
+2026-12-23T16:46:35+05:30 arch mosquitto[300913]: 1798024595: New connection from 192.168.1.1:43922 on port 8883.
+2026-12-23T16:46:35+05:30 arch mosquitto[300913]: 1798024595: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:46:35+05:30 arch mosquitto[300913]: 1798024595: Client 192.168.1.1 [192.168.1.1:43922] disconnected: Protocol error.
+2026-12-23T16:46:50+05:30 arch mosquitto[300913]: 1798024610: New connection from 192.168.1.1:44054 on port 8883.
+2026-12-23T16:46:50+05:30 arch mosquitto[300913]: 1798024610: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:46:50+05:30 arch mosquitto[300913]: 1798024610: Client 192.168.1.1 [192.168.1.1:44054] disconnected: Protocol error.
+2026-12-23T16:47:05+05:30 arch mosquitto[300913]: 1798024625: New connection from 192.168.1.1:44186 on port 8883.
+2026-12-23T16:47:05+05:30 arch mosquitto[300913]: 1798024625: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:47:05+05:30 arch mosquitto[300913]: 1798024625: Client 192.168.1.1 [192.168.1.1:44186] disconnected: Protocol error.
+2026-12-23T16:47:21+05:30 arch mosquitto[300913]: 1798024641: New connection from 192.168.1.1:44318 on port 8883.
+2026-12-23T16:47:21+05:30 arch mosquitto[300913]: 1798024641: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:47:21+05:30 arch mosquitto[300913]: 1798024641: Client 192.168.1.1 [192.168.1.1:44318] disconnected: Protocol error.
+2026-12-23T16:47:46+05:30 arch mosquitto[300913]: 1798024666: New connection from 192.168.1.1:44450 on port 8883.
+2026-12-23T16:47:46+05:30 arch mosquitto[300913]: 1798024666: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:47:46+05:30 arch mosquitto[300913]: 1798024666: Client 192.168.1.1 [192.168.1.1:44450] disconnected: Protocol error.
+2026-12-23T16:48:01+05:30 arch mosquitto[300913]: 1798024681: New connection from 192.168.1.1:44570 on port 8883.
+2026-12-23T16:48:01+05:30 arch mosquitto[300913]: 1798024681: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:48:01+05:30 arch mosquitto[300913]: 1798024681: Client 192.168.1.1 [192.168.1.1:44570] disconnected: Protocol error.
+2026-12-23T16:48:16+05:30 arch mosquitto[300913]: 1798024696: New connection from 192.168.1.1:44690 on port 8883.
+2026-12-23T16:48:16+05:30 arch mosquitto[300913]: 1798024696: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:48:16+05:30 arch mosquitto[300913]: 1798024696: Client 192.168.1.1 [192.168.1.1:44690] disconnected: Protocol error.
+2026-12-23T16:48:31+05:30 arch mosquitto[300913]: 1798024711: New connection from 192.168.1.1:44810 on port 8883.
+2026-12-23T16:48:31+05:30 arch mosquitto[300913]: 1798024711: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:48:31+05:30 arch mosquitto[300913]: 1798024711: Client 192.168.1.1 [192.168.1.1:44810] disconnected: Protocol error.
+2026-12-23T16:48:56+05:30 arch mosquitto[300913]: 1798024736: New connection from 192.168.1.1:44930 on port 8883.
+2026-12-23T16:48:56+05:30 arch mosquitto[300913]: 1798024736: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:48:56+05:30 arch mosquitto[300913]: 1798024736: Client 192.168.1.1 [192.168.1.1:44930] disconnected: Protocol error.
+2026-12-23T16:49:21+05:30 arch mosquitto[300913]: 1798024761: New connection from 192.168.1.1:45050 on port 8883.
+2026-12-23T16:49:21+05:30 arch mosquitto[300913]: 1798024761: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:49:21+05:30 arch mosquitto[300913]: 1798024761: Client 192.168.1.1 [192.168.1.1:45050] disconnected: Protocol error.
+2026-12-23T16:49:35+05:30 arch mosquitto[300913]: 1798024775: New connection from 192.168.1.1:45170 on port 8883.
+2026-12-23T16:49:35+05:30 arch mosquitto[300913]: 1798024775: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:49:35+05:30 arch mosquitto[300913]: 1798024775: Client 192.168.1.1 [192.168.1.1:45170] disconnected: Protocol error.
+2026-12-23T16:50:00+05:30 arch mosquitto[300913]: 1798024800: New connection from 192.168.1.1:45290 on port 8883.
+2026-12-23T16:50:00+05:30 arch mosquitto[300913]: 1798024800: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:50:00+05:30 arch mosquitto[300913]: 1798024800: Client 192.168.1.1 [192.168.1.1:45290] disconnected: Protocol error.
+2026-12-23T16:50:16+05:30 arch mosquitto[300913]: 1798024816: New connection from 192.168.1.1:45410 on port 8883.
+2026-12-23T16:50:16+05:30 arch mosquitto[300913]: 1798024816: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:50:16+05:30 arch mosquitto[300913]: 1798024816: Client 192.168.1.1 [192.168.1.1:45410] disconnected: Protocol error.
+2026-12-23T16:50:41+05:30 arch mosquitto[300913]: 1798024841: New connection from 192.168.1.1:45530 on port 8883.
+2026-12-23T16:50:41+05:30 arch mosquitto[300913]: 1798024841: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:50:41+05:30 arch mosquitto[300913]: 1798024841: Client 192.168.1.1 [192.168.1.1:45530] disconnected: Protocol error.
+2026-12-23T16:50:56+05:30 arch mosquitto[300913]: 1798024856: New connection from 192.168.1.1:45650 on port 8883.
+2026-12-23T16:50:56+05:30 arch mosquitto[300913]: 1798024856: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:50:56+05:30 arch mosquitto[300913]: 1798024856: Client 192.168.1.1 [192.168.1.1:45650] disconnected: Protocol error.
+2026-12-23T16:51:21+05:30 arch mosquitto[300913]: 1798024881: New connection from 192.168.1.1:45770 on port 8883.
+2026-12-23T16:51:21+05:30 arch mosquitto[300913]: 1798024881: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:51:21+05:30 arch mosquitto[300913]: 1798024881: Client 192.168.1.1 [192.168.1.1:45770] disconnected: Protocol error.
+2026-12-23T16:51:56+05:30 arch mosquitto[300913]: 1798024916: New connection from 192.168.1.1:49320 on port 8883.
+2026-12-23T16:51:56+05:30 arch mosquitto[300913]: 1798024916: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:51:56+05:30 arch mosquitto[300913]: 1798024916: Client 192.168.1.1 [192.168.1.1:49320] disconnected: Protocol error.
+2026-12-23T16:52:04+05:30 arch mosquitto[300913]: 1798024924: New connection from 192.168.1.43:51966 on port 8883.
+2026-12-23T16:52:04+05:30 arch mosquitto[300913]: 1798024924: Client 192.168.1.43 [192.168.1.43:51966] disconnected: connection closed by client.
+2026-12-23T16:52:11+05:30 arch mosquitto[300913]: 1798024931: New connection from 192.168.1.1:49440 on port 8883.
+2026-12-23T16:52:11+05:30 arch mosquitto[300913]: 1798024931: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:52:11+05:30 arch mosquitto[300913]: 1798024931: Client 192.168.1.1 [192.168.1.1:49440] disconnected: Protocol error.
+2026-12-23T16:52:26+05:30 arch mosquitto[300913]: 1798024946: New connection from 192.168.1.1:49560 on port 8883.
+2026-12-23T16:52:26+05:30 arch mosquitto[300913]: 1798024946: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:52:26+05:30 arch mosquitto[300913]: 1798024946: Client 192.168.1.1 [192.168.1.1:49560] disconnected: Protocol error.
+2026-12-23T16:52:51+05:30 arch mosquitto[300913]: 1798024971: New connection from 192.168.1.1:49680 on port 8883.
+2026-12-23T16:52:51+05:30 arch mosquitto[300913]: 1798024971: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:52:51+05:30 arch mosquitto[300913]: 1798024971: Client 192.168.1.1 [192.168.1.1:49680] disconnected: Protocol error.
+2026-12-23T16:53:16+05:30 arch mosquitto[300913]: 1798024996: New connection from 192.168.1.1:49800 on port 8883.
+2026-12-23T16:53:16+05:30 arch mosquitto[300913]: 1798024996: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:53:16+05:30 arch mosquitto[300913]: 1798024996: Client 192.168.1.1 [192.168.1.1:49800] disconnected: Protocol error.
+2026-12-23T16:53:31+05:30 arch mosquitto[300913]: 1798025011: New connection from 192.168.1.1:49920 on port 8883.
+2026-12-23T16:53:31+05:30 arch mosquitto[300913]: 1798025011: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:53:31+05:30 arch mosquitto[300913]: 1798025011: Client 192.168.1.1 [192.168.1.1:49920] disconnected: Protocol error.
+2026-12-23T16:53:55+05:30 arch mosquitto[300913]: 1798025035: New connection from 192.168.1.1:46610 on port 8883.
+2026-12-23T16:53:55+05:30 arch mosquitto[300913]: 1798025035: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:53:55+05:30 arch mosquitto[300913]: 1798025035: Client 192.168.1.1 [192.168.1.1:46610] disconnected: Protocol error.
+2026-12-23T16:54:30+05:30 arch mosquitto[300913]: 1798025070: New connection from 192.168.1.1:46730 on port 8883.
+2026-12-23T16:54:30+05:30 arch mosquitto[300913]: 1798025070: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:54:30+05:30 arch mosquitto[300913]: 1798025070: Client 192.168.1.1 [192.168.1.1:46730] disconnected: Protocol error.
+2026-12-23T16:54:45+05:30 arch mosquitto[300913]: 1798025085: New connection from 192.168.1.1:46850 on port 8883.
+2026-12-23T16:54:45+05:30 arch mosquitto[300913]: 1798025085: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:54:45+05:30 arch mosquitto[300913]: 1798025085: Client 192.168.1.1 [192.168.1.1:46850] disconnected: Protocol error.
+2026-12-23T16:55:00+05:30 arch mosquitto[300913]: 1798025100: New connection from 192.168.1.1:46970 on port 8883.
+2026-12-23T16:55:00+05:30 arch mosquitto[300913]: 1798025100: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:55:00+05:30 arch mosquitto[300913]: 1798025100: Client 192.168.1.1 [192.168.1.1:46970] disconnected: Protocol error.
+2026-12-23T16:55:06+05:30 arch mosquitto[300913]: 1798025106: New connection from 192.168.1.43:54380 on port 8883.
+2026-12-23T16:55:06+05:30 arch mosquitto[300913]: 1798025106: New client connected from 192.168.1.43:54380 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T16:55:06+05:30 arch mosquitto[300913]: 1798025106: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T16:55:06+05:30 arch mosquitto[300913]: 1798025106: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:54380] disconnected.
+2026-12-23T16:55:15+05:30 arch mosquitto[300913]: 1798025115: New connection from 192.168.1.1:47090 on port 8883.
+2026-12-23T16:55:15+05:30 arch mosquitto[300913]: 1798025115: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:55:15+05:30 arch mosquitto[300913]: 1798025115: Client 192.168.1.1 [192.168.1.1:47090] disconnected: Protocol error.
+2026-12-23T16:55:50+05:30 arch mosquitto[300913]: 1798025150: New connection from 192.168.1.1:47210 on port 8883.
+2026-12-23T16:55:50+05:30 arch mosquitto[300913]: 1798025150: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:55:50+05:30 arch mosquitto[300913]: 1798025150: Client 192.168.1.1 [192.168.1.1:47210] disconnected: Protocol error.
+2026-12-23T16:56:05+05:30 arch mosquitto[300913]: 1798025165: New connection from 192.168.1.1:47330 on port 8883.
+2026-12-23T16:56:05+05:30 arch mosquitto[300913]: 1798025165: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:56:05+05:30 arch mosquitto[300913]: 1798025165: Client 192.168.1.1 [192.168.1.1:47330] disconnected: Protocol error.
+2026-12-23T16:56:16+05:30 arch mosquitto[300913]: 1798025176: New connection from 192.168.1.43:49706 on port 8883.
+2026-12-23T16:56:16+05:30 arch mosquitto[300913]: 1798025176: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:54380] disconnected: session taken over.
+2026-12-23T16:56:16+05:30 arch mosquitto[300913]: 1798025176: New client connected from 192.168.1.43:49706 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T16:56:16+05:30 arch mosquitto[300913]: 1798025176: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T16:56:20+05:30 arch mosquitto[300913]: 1798025180: New connection from 192.168.1.1:47450 on port 8883.
+2026-12-23T16:56:20+05:30 arch mosquitto[300913]: 1798025180: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:56:20+05:30 arch mosquitto[300913]: 1798025180: Client 192.168.1.1 [192.168.1.1:47450] disconnected: Protocol error.
+2026-12-23T16:56:44+05:30 arch mosquitto[300913]: 1798025204: New connection from 192.168.1.1:47570 on port 8883.
+2026-12-23T16:56:44+05:30 arch mosquitto[300913]: 1798025204: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:56:44+05:30 arch mosquitto[300913]: 1798025204: Client 192.168.1.1 [192.168.1.1:47570] disconnected: Protocol error.
+2026-12-23T16:57:09+05:30 arch mosquitto[300913]: 1798025229: New connection from 192.168.1.1:47690 on port 8883.
+2026-12-23T16:57:09+05:30 arch mosquitto[300913]: 1798025229: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:57:09+05:30 arch mosquitto[300913]: 1798025229: Client 192.168.1.1 [192.168.1.1:47690] disconnected: Protocol error.
+2026-12-23T16:57:24+05:30 arch mosquitto[300913]: 1798025244: New connection from 192.168.1.1:47810 on port 8883.
+2026-12-23T16:57:24+05:30 arch mosquitto[300913]: 1798025244: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:57:24+05:30 arch mosquitto[300913]: 1798025244: Client 192.168.1.1 [192.168.1.1:47810] disconnected: Protocol error.
+2026-12-23T16:57:49+05:30 arch mosquitto[300913]: 1798025269: New connection from 192.168.1.1:47930 on port 8883.
+2026-12-23T16:57:49+05:30 arch mosquitto[300913]: 1798025269: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:57:49+05:30 arch mosquitto[300913]: 1798025269: Client 192.168.1.1 [192.168.1.1:47930] disconnected: Protocol error.
+2026-12-23T16:58:24+05:30 arch mosquitto[300913]: 1798025304: New connection from 192.168.1.1:48050 on port 8883.
+2026-12-23T16:58:24+05:30 arch mosquitto[300913]: 1798025304: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:58:24+05:30 arch mosquitto[300913]: 1798025304: Client 192.168.1.1 [192.168.1.1:48050] disconnected: Protocol error.
+2026-12-23T16:58:38+05:30 arch mosquitto[300913]: 1798025318: New connection from 192.168.1.1:48170 on port 8883.
+2026-12-23T16:58:39+05:30 arch mosquitto[300913]: 1798025319: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:58:39+05:30 arch mosquitto[300913]: 1798025319: Client 192.168.1.1 [192.168.1.1:48170] disconnected: Protocol error.
+2026-12-23T16:58:53+05:30 arch mosquitto[300913]: 1798025333: New connection from 192.168.1.1:48290 on port 8883.
+2026-12-23T16:58:53+05:30 arch mosquitto[300913]: 1798025333: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:58:53+05:30 arch mosquitto[300913]: 1798025333: Client 192.168.1.1 [192.168.1.1:48290] disconnected: Protocol error.
+2026-12-23T16:59:18+05:30 arch mosquitto[300913]: 1798025358: New connection from 192.168.1.1:48410 on port 8883.
+2026-12-23T16:59:18+05:30 arch mosquitto[300913]: 1798025358: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:59:18+05:30 arch mosquitto[300913]: 1798025358: Client 192.168.1.1 [192.168.1.1:48410] disconnected: Protocol error.
+2026-12-23T16:59:43+05:30 arch mosquitto[300913]: 1798025383: New connection from 192.168.1.1:48530 on port 8883.
+2026-12-23T16:59:43+05:30 arch mosquitto[300913]: 1798025383: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:59:43+05:30 arch mosquitto[300913]: 1798025383: Client 192.168.1.1 [192.168.1.1:48530] disconnected: Protocol error.
+2026-12-23T16:59:58+05:30 arch mosquitto[300913]: 1798025397: New connection from 192.168.1.1:48650 on port 8883.
+2026-12-23T16:59:58+05:30 arch mosquitto[300913]: 1798025398: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T16:59:58+05:30 arch mosquitto[300913]: 1798025398: Client 192.168.1.1 [192.168.1.1:48650] disconnected: Protocol error.
+2026-12-23T17:00:22+05:30 arch mosquitto[300913]: 1798025422: New connection from 192.168.1.1:48770 on port 8883.
+2026-12-23T17:00:23+05:30 arch mosquitto[300913]: 1798025423: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:00:23+05:30 arch mosquitto[300913]: 1798025423: Client 192.168.1.1 [192.168.1.1:48770] disconnected: Protocol error.
+2026-12-23T17:00:49+05:30 arch mosquitto[300913]: 1798025449: New connection from 192.168.1.1:48890 on port 8883.
+2026-12-23T17:00:49+05:30 arch mosquitto[300913]: 1798025449: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:00:49+05:30 arch mosquitto[300913]: 1798025449: Client 192.168.1.1 [192.168.1.1:48890] disconnected: Protocol error.
+2026-12-23T17:01:04+05:30 arch mosquitto[300913]: 1798025464: New connection from 192.168.1.1:49010 on port 8883.
+2026-12-23T17:01:04+05:30 arch mosquitto[300913]: 1798025464: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:01:04+05:30 arch mosquitto[300913]: 1798025464: Client 192.168.1.1 [192.168.1.1:49010] disconnected: Protocol error.
+2026-12-23T17:01:29+05:30 arch mosquitto[300913]: 1798025489: New connection from 192.168.1.1:49130 on port 8883.
+2026-12-23T17:01:29+05:30 arch mosquitto[300913]: 1798025489: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:01:29+05:30 arch mosquitto[300913]: 1798025489: Client 192.168.1.1 [192.168.1.1:49130] disconnected: Protocol error.
+2026-12-23T17:01:44+05:30 arch mosquitto[300913]: 1798025504: New connection from 192.168.1.1:49250 on port 8883.
+2026-12-23T17:01:44+05:30 arch mosquitto[300913]: 1798025504: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:01:44+05:30 arch mosquitto[300913]: 1798025504: Client 192.168.1.1 [192.168.1.1:49250] disconnected: Protocol error.
+2026-12-23T17:02:09+05:30 arch mosquitto[300913]: 1798025529: New connection from 192.168.1.1:49370 on port 8883.
+2026-12-23T17:02:09+05:30 arch mosquitto[300913]: 1798025529: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:02:09+05:30 arch mosquitto[300913]: 1798025529: Client 192.168.1.1 [192.168.1.1:49370] disconnected: Protocol error.
+2026-12-23T17:02:34+05:30 arch mosquitto[300913]: 1798025554: New connection from 192.168.1.1:49490 on port 8883.
+2026-12-23T17:02:34+05:30 arch mosquitto[300913]: 1798025554: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:02:34+05:30 arch mosquitto[300913]: 1798025554: Client 192.168.1.1 [192.168.1.1:49490] disconnected: Protocol error.
+2026-12-23T17:02:49+05:30 arch mosquitto[300913]: 1798025569: New connection from 192.168.1.1:49610 on port 8883.
+2026-12-23T17:02:49+05:30 arch mosquitto[300913]: 1798025569: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:02:49+05:30 arch mosquitto[300913]: 1798025569: Client 192.168.1.1 [192.168.1.1:49610] disconnected: Protocol error.
+2026-12-23T17:03:24+05:30 arch mosquitto[300913]: 1798025604: New connection from 192.168.1.1:49730 on port 8883.
+2026-12-23T17:03:24+05:30 arch mosquitto[300913]: 1798025604: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:03:24+05:30 arch mosquitto[300913]: 1798025604: Client 192.168.1.1 [192.168.1.1:49730] disconnected: Protocol error.
+2026-12-23T17:03:39+05:30 arch mosquitto[300913]: 1798025619: New connection from 192.168.1.1:49850 on port 8883.
+2026-12-23T17:03:39+05:30 arch mosquitto[300913]: 1798025619: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:03:39+05:30 arch mosquitto[300913]: 1798025619: Client 192.168.1.1 [192.168.1.1:49850] disconnected: Protocol error.
+2026-12-23T17:03:54+05:30 arch mosquitto[300913]: 1798025634: New connection from 192.168.1.1:49970 on port 8883.
+2026-12-23T17:03:54+05:30 arch mosquitto[300913]: 1798025634: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:03:54+05:30 arch mosquitto[300913]: 1798025634: Client 192.168.1.1 [192.168.1.1:49970] disconnected: Protocol error.
+2026-12-23T17:04:15+05:30 arch mosquitto[300913]: 1798025655: Saving in-memory database to /var/lib/mosquitto//mosquitto.db.
+2026-12-23T17:04:18+05:30 arch mosquitto[300913]: 1798025658: New connection from 192.168.1.1:50090 on port 8883.
+2026-12-23T17:04:19+05:30 arch mosquitto[300913]: 1798025659: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:04:19+05:30 arch mosquitto[300913]: 1798025659: Client 192.168.1.1 [192.168.1.1:50090] disconnected: Protocol error.
+2026-12-23T17:04:43+05:30 arch mosquitto[300913]: 1798025683: New connection from 192.168.1.1:50210 on port 8883.
+2026-12-23T17:04:44+05:30 arch mosquitto[300913]: 1798025684: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:04:44+05:30 arch mosquitto[300913]: 1798025684: Client 192.168.1.1 [192.168.1.1:50210] disconnected: Protocol error.
+2026-12-23T17:04:58+05:30 arch mosquitto[300913]: 1798025698: New connection from 192.168.1.1:50330 on port 8883.
+2026-12-23T17:04:58+05:30 arch mosquitto[300913]: 1798025698: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:04:58+05:30 arch mosquitto[300913]: 1798025698: Client 192.168.1.1 [192.168.1.1:50330] disconnected: Protocol error.
+2026-12-23T17:05:23+05:30 arch mosquitto[300913]: 1798025723: New connection from 192.168.1.1:50450 on port 8883.
+2026-12-23T17:05:23+05:30 arch mosquitto[300913]: 1798025723: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:05:23+05:30 arch mosquitto[300913]: 1798025723: Client 192.168.1.1 [192.168.1.1:50450] disconnected: Protocol error.
+2026-12-23T17:05:58+05:30 arch mosquitto[300913]: 1798025758: New connection from 192.168.1.1:50570 on port 8883.
+2026-12-23T17:05:58+05:30 arch mosquitto[300913]: 1798025758: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:05:58+05:30 arch mosquitto[300913]: 1798025758: Client 192.168.1.1 [192.168.1.1:50570] disconnected: Protocol error.
+2026-12-23T17:06:13+05:30 arch mosquitto[300913]: 1798025773: New connection from 192.168.1.1:50690 on port 8883.
+2026-12-23T17:06:13+05:30 arch mosquitto[300913]: 1798025773: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:06:13+05:30 arch mosquitto[300913]: 1798025773: Client 192.168.1.1 [192.168.1.1:50690] disconnected: Protocol error.
+2026-12-23T17:06:28+05:30 arch mosquitto[300913]: 1798025788: New connection from 192.168.1.1:50810 on port 8883.
+2026-12-23T17:06:28+05:30 arch mosquitto[300913]: 1798025788: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:06:28+05:30 arch mosquitto[300913]: 1798025788: Client 192.168.1.1 [192.168.1.1:50810] disconnected: Protocol error.
+2026-12-23T17:06:52+05:30 arch mosquitto[300913]: 1798025812: New connection from 192.168.1.1:50930 on port 8883.
+2026-12-23T17:06:52+05:30 arch mosquitto[300913]: 1798025812: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:06:52+05:30 arch mosquitto[300913]: 1798025812: Client 192.168.1.1 [192.168.1.1:50930] disconnected: Protocol error.
+2026-12-23T17:07:17+05:30 arch mosquitto[300913]: 1798025837: New connection from 192.168.1.1:51050 on port 8883.
+2026-12-23T17:07:17+05:30 arch mosquitto[300913]: 1798025837: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:07:17+05:30 arch mosquitto[300913]: 1798025837: Client 192.168.1.1 [192.168.1.1:51050] disconnected: Protocol error.
+2026-12-23T17:07:31+05:30 arch mosquitto[300913]: 1798025851: New connection from 192.168.1.1:51170 on port 8883.
+2026-12-23T17:07:31+05:30 arch mosquitto[300913]: 1798025851: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:07:31+05:30 arch mosquitto[300913]: 1798025851: Client 192.168.1.1 [192.168.1.1:51170] disconnected: Protocol error.
+2026-12-23T17:07:56+05:30 arch mosquitto[300913]: 1798025876: New connection from 192.168.1.1:51290 on port 8883.
+2026-12-23T17:07:56+05:30 arch mosquitto[300913]: 1798025876: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:07:56+05:30 arch mosquitto[300913]: 1798025876: Client 192.168.1.1 [192.168.1.1:51290] disconnected: Protocol error.
+2026-12-23T17:08:11+05:30 arch mosquitto[300913]: 1798025891: New connection from 192.168.1.1:51410 on port 8883.
+2026-12-23T17:08:11+05:30 arch mosquitto[300913]: 1798025891: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:08:11+05:30 arch mosquitto[300913]: 1798025891: Client 192.168.1.1 [192.168.1.1:51410] disconnected: Protocol error.
+2026-12-23T17:08:36+05:30 arch mosquitto[300913]: 1798025916: New connection from 192.168.1.1:51530 on port 8883.
+2026-12-23T17:08:36+05:30 arch mosquitto[300913]: 1798025916: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:08:36+05:30 arch mosquitto[300913]: 1798025916: Client 192.168.1.1 [192.168.1.1:51530] disconnected: Protocol error.
+2026-12-23T17:09:01+05:30 arch mosquitto[300913]: 1798025941: New connection from 192.168.1.1:51650 on port 8883.
+2026-12-23T17:09:01+05:30 arch mosquitto[300913]: 1798025941: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:09:01+05:30 arch mosquitto[300913]: 1798025941: Client 192.168.1.1 [192.168.1.1:51650] disconnected: Protocol error.
+2026-12-23T17:09:16+05:30 arch mosquitto[300913]: 1798025956: New connection from 192.168.1.1:51770 on port 8883.
+2026-12-23T17:09:16+05:30 arch mosquitto[300913]: 1798025956: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:09:16+05:30 arch mosquitto[300913]: 1798025956: Client 192.168.1.1 [192.168.1.1:51770] disconnected: Protocol error.
+2026-12-23T17:09:27+05:30 arch mosquitto[300913]: 1798025967: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:49706] disconnected: exceeded timeout.
+2026-12-23T17:09:45+05:30 arch mosquitto[300913]: 1798025985: New connection from 192.168.1.43:46774 on port 8883.
+2026-12-23T17:09:45+05:30 arch mosquitto[300913]: 1798025985: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:49706] disconnected: session taken over.
+2026-12-23T17:09:45+05:30 arch mosquitto[300913]: 1798025985: New client connected from 192.168.1.43:46774 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T17:09:45+05:30 arch mosquitto[300913]: 1798025985: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:09:51+05:30 arch mosquitto[300913]: 1798025991: New connection from 192.168.1.1:51890 on port 8883.
+2026-12-23T17:09:51+05:30 arch mosquitto[300913]: 1798025991: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:09:51+05:30 arch mosquitto[300913]: 1798025991: Client 192.168.1.1 [192.168.1.1:51890] disconnected: Protocol error.
+2026-12-23T17:10:05+05:30 arch mosquitto[300913]: 1798026005: New connection from 192.168.1.1:52010 on port 8883.
+2026-12-23T17:10:05+05:30 arch mosquitto[300913]: 1798026005: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:10:05+05:30 arch mosquitto[300913]: 1798026005: Client 192.168.1.1 [192.168.1.1:52010] disconnected: Protocol error.
+2026-12-23T17:10:20+05:30 arch mosquitto[300913]: 1798026020: New connection from 192.168.1.1:52130 on port 8883.
+2026-12-23T17:10:20+05:30 arch mosquitto[300913]: 1798026020: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:10:20+05:30 arch mosquitto[300913]: 1798026020: Client 192.168.1.1 [192.168.1.1:52130] disconnected: Protocol error.
+2026-12-23T17:10:45+05:30 arch mosquitto[300913]: 1798026045: New connection from 192.168.1.1:52250 on port 8883.
+2026-12-23T17:10:45+05:30 arch mosquitto[300913]: 1798026045: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:10:45+05:30 arch mosquitto[300913]: 1798026045: Client 192.168.1.1 [192.168.1.1:52250] disconnected: Protocol error.
+2026-12-23T17:11:10+05:30 arch mosquitto[300913]: 1798026070: New connection from 192.168.1.1:52370 on port 8883.
+2026-12-23T17:11:10+05:30 arch mosquitto[300913]: 1798026070: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:11:10+05:30 arch mosquitto[300913]: 1798026070: Client 192.168.1.1 [192.168.1.1:52370] disconnected: Protocol error.
+2026-12-23T17:11:25+05:30 arch mosquitto[300913]: 1798026085: New connection from 192.168.1.1:52490 on port 8883.
+2026-12-23T17:11:26+05:30 arch mosquitto[300913]: 1798026086: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:11:26+05:30 arch mosquitto[300913]: 1798026086: Client 192.168.1.1 [192.168.1.1:52490] disconnected: Protocol error.
+2026-12-23T17:11:50+05:30 arch mosquitto[300913]: 1798026110: New connection from 192.168.1.1:52610 on port 8883.
+2026-12-23T17:11:50+05:30 arch mosquitto[300913]: 1798026110: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:11:50+05:30 arch mosquitto[300913]: 1798026110: Client 192.168.1.1 [192.168.1.1:52610] disconnected: Protocol error.
+2026-12-23T17:12:25+05:30 arch mosquitto[300913]: 1798026145: New connection from 192.168.1.1:52730 on port 8883.
+2026-12-23T17:12:25+05:30 arch mosquitto[300913]: 1798026145: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:12:25+05:30 arch mosquitto[300913]: 1798026145: Client 192.168.1.1 [192.168.1.1:52730] disconnected: Protocol error.
+2026-12-23T17:12:40+05:30 arch mosquitto[300913]: 1798026160: New connection from 192.168.1.1:52850 on port 8883.
+2026-12-23T17:12:40+05:30 arch mosquitto[300913]: 1798026160: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:12:40+05:30 arch mosquitto[300913]: 1798026160: Client 192.168.1.1 [192.168.1.1:52850] disconnected: Protocol error.
+2026-12-23T17:12:55+05:30 arch mosquitto[300913]: 1798026175: New connection from 192.168.1.1:52970 on port 8883.
+2026-12-23T17:12:55+05:30 arch mosquitto[300913]: 1798026175: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:12:55+05:30 arch mosquitto[300913]: 1798026175: Client 192.168.1.1 [192.168.1.1:52970] disconnected: Protocol error.
+2026-12-23T17:13:20+05:30 arch mosquitto[300913]: 1798026200: New connection from 192.168.1.1:53090 on port 8883.
+2026-12-23T17:13:20+05:30 arch mosquitto[300913]: 1798026200: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:13:20+05:30 arch mosquitto[300913]: 1798026200: Client 192.168.1.1 [192.168.1.1:53090] disconnected: Protocol error.
+2026-12-23T17:13:44+05:30 arch mosquitto[300913]: 1798026224: New connection from 192.168.1.1:53210 on port 8883.
+2026-12-23T17:13:44+05:30 arch mosquitto[300913]: 1798026224: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:13:44+05:30 arch mosquitto[300913]: 1798026224: Client 192.168.1.1 [192.168.1.1:53210] disconnected: Protocol error.
+2026-12-23T17:13:58+05:30 arch mosquitto[300913]: 1798026238: New connection from 192.168.1.1:53330 on port 8883.
+2026-12-23T17:13:58+05:30 arch mosquitto[300913]: 1798026238: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:13:58+05:30 arch mosquitto[300913]: 1798026238: Client 192.168.1.1 [192.168.1.1:53330] disconnected: Protocol error.
+2026-12-23T17:14:23+05:30 arch mosquitto[300913]: 1798026263: New connection from 192.168.1.1:53450 on port 8883.
+2026-12-23T17:14:23+05:30 arch mosquitto[300913]: 1798026263: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:14:23+05:30 arch mosquitto[300913]: 1798026263: Client 192.168.1.1 [192.168.1.1:53450] disconnected: Protocol error.
+2026-12-23T17:14:38+05:30 arch mosquitto[300913]: 1798026278: New connection from 192.168.1.1:53570 on port 8883.
+2026-12-23T17:14:38+05:30 arch mosquitto[300913]: 1798026278: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:14:38+05:30 arch mosquitto[300913]: 1798026278: Client 192.168.1.1 [192.168.1.1:53570] disconnected: Protocol error.
+2026-12-23T17:14:56+05:30 arch mosquitto[300913]: 1798026296: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:46774] disconnected: exceeded timeout.
+2026-12-23T17:15:03+05:30 arch mosquitto[300913]: 1798026303: New connection from 192.168.1.1:53690 on port 8883.
+2026-12-23T17:15:03+05:30 arch mosquitto[300913]: 1798026303: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:15:03+05:30 arch mosquitto[300913]: 1798026303: Client 192.168.1.1 [192.168.1.1:53690] disconnected: Protocol error.
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: New connection from 192.168.1.43:59364 on port 8883.
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: New connection from 192.168.1.1:53810 on port 8883.
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: Client 192.168.1.1 [192.168.1.1:53810] disconnected: Protocol error.
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:46774] disconnected: session taken over.
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: New client connected from 192.168.1.43:59364 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T17:15:18+05:30 arch mosquitto[300913]: 1798026318: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:15:33+05:30 arch mosquitto[300913]: 1798026333: New connection from 192.168.1.1:53930 on port 8883.
+2026-12-23T17:15:33+05:30 arch mosquitto[300913]: 1798026333: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:15:33+05:30 arch mosquitto[300913]: 1798026333: Client 192.168.1.1 [192.168.1.1:53930] disconnected: Protocol error.
+2026-12-23T17:15:48+05:30 arch mosquitto[300913]: 1798026348: New connection from 192.168.1.1:54050 on port 8883.
+2026-12-23T17:15:48+05:30 arch mosquitto[300913]: 1798026348: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:15:48+05:30 arch mosquitto[300913]: 1798026348: Client 192.168.1.1 [192.168.1.1:54050] disconnected: Protocol error.
+2026-12-23T17:16:23+05:30 arch mosquitto[300913]: 1798026383: New connection from 192.168.1.1:54170 on port 8883.
+2026-12-23T17:16:24+05:30 arch mosquitto[300913]: 1798026384: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:16:24+05:30 arch mosquitto[300913]: 1798026384: Client 192.168.1.1 [192.168.1.1:54170] disconnected: Protocol error.
+2026-12-23T17:16:39+05:30 arch mosquitto[300913]: 1798026399: New connection from 192.168.1.1:54290 on port 8883.
+2026-12-23T17:16:39+05:30 arch mosquitto[300913]: 1798026399: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:16:39+05:30 arch mosquitto[300913]: 1798026399: Client 192.168.1.1 [192.168.1.1:54290] disconnected: Protocol error.
+2026-12-23T17:16:54+05:30 arch mosquitto[300913]: 1798026414: New connection from 192.168.1.1:54410 on port 8883.
+2026-12-23T17:16:54+05:30 arch mosquitto[300913]: 1798026414: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:16:54+05:30 arch mosquitto[300913]: 1798026414: Client 192.168.1.1 [192.168.1.1:54410] disconnected: Protocol error.
+2026-12-23T17:17:09+05:30 arch mosquitto[300913]: 1798026429: New connection from 192.168.1.1:54530 on port 8883.
+2026-12-23T17:17:09+05:30 arch mosquitto[300913]: 1798026429: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:17:09+05:30 arch mosquitto[300913]: 1798026429: Client 192.168.1.1 [192.168.1.1:54530] disconnected: Protocol error.
+2026-12-23T17:17:44+05:30 arch mosquitto[300913]: 1798026464: New connection from 192.168.1.1:54650 on port 8883.
+2026-12-23T17:17:44+05:30 arch mosquitto[300913]: 1798026464: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:17:44+05:30 arch mosquitto[300913]: 1798026464: Client 192.168.1.1 [192.168.1.1:54650] disconnected: Protocol error.
+2026-12-23T17:17:59+05:30 arch mosquitto[300913]: 1798026478: New connection from 192.168.1.1:54770 on port 8883.
+2026-12-23T17:17:59+05:30 arch mosquitto[300913]: 1798026479: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:17:59+05:30 arch mosquitto[300913]: 1798026479: Client 192.168.1.1 [192.168.1.1:54770] disconnected: Protocol error.
+2026-12-23T17:18:13+05:30 arch mosquitto[300913]: 1798026493: New connection from 192.168.1.1:54890 on port 8883.
+2026-12-23T17:18:14+05:30 arch mosquitto[300913]: 1798026494: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:18:14+05:30 arch mosquitto[300913]: 1798026494: Client 192.168.1.1 [192.168.1.1:54890] disconnected: Protocol error.
+2026-12-23T17:18:21+05:30 arch mosquitto[300913]: 1798026501: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:59364] disconnected: exceeded timeout.
+2026-12-23T17:18:28+05:30 arch mosquitto[300913]: 1798026508: New connection from 192.168.1.1:55010 on port 8883.
+2026-12-23T17:18:28+05:30 arch mosquitto[300913]: 1798026508: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:18:28+05:30 arch mosquitto[300913]: 1798026508: Client 192.168.1.1 [192.168.1.1:55010] disconnected: Protocol error.
+2026-12-23T17:18:41+05:30 arch mosquitto[300913]: 1798026521: New connection from 192.168.1.43:48528 on port 8883.
+2026-12-23T17:18:41+05:30 arch mosquitto[300913]: 1798026521: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:59364] disconnected: session taken over.
+2026-12-23T17:18:41+05:30 arch mosquitto[300913]: 1798026521: New client connected from 192.168.1.43:48528 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T17:18:41+05:30 arch mosquitto[300913]: 1798026521: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:18:43+05:30 arch mosquitto[300913]: 1798026523: New connection from 192.168.1.1:55130 on port 8883.
+2026-12-23T17:18:43+05:30 arch mosquitto[300913]: 1798026523: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:18:43+05:30 arch mosquitto[300913]: 1798026523: Client 192.168.1.1 [192.168.1.1:55130] disconnected: Protocol error.
+2026-12-23T17:19:09+05:30 arch mosquitto[300913]: 1798026549: New connection from 192.168.1.1:55250 on port 8883.
+2026-12-23T17:19:09+05:30 arch mosquitto[300913]: 1798026549: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:19:09+05:30 arch mosquitto[300913]: 1798026549: Client 192.168.1.1 [192.168.1.1:55250] disconnected: Protocol error.
+2026-12-23T17:19:24+05:30 arch mosquitto[300913]: 1798026564: New connection from 192.168.1.1:55370 on port 8883.
+2026-12-23T17:19:24+05:30 arch mosquitto[300913]: 1798026564: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:19:24+05:30 arch mosquitto[300913]: 1798026564: Client 192.168.1.1 [192.168.1.1:55370] disconnected: Protocol error.
+2026-12-23T17:19:48+05:30 arch mosquitto[300913]: 1798026588: New connection from 192.168.1.1:55490 on port 8883.
+2026-12-23T17:19:48+05:30 arch mosquitto[300913]: 1798026588: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:19:48+05:30 arch mosquitto[300913]: 1798026588: Client 192.168.1.1 [192.168.1.1:55490] disconnected: Protocol error.
+2026-12-23T17:20:03+05:30 arch mosquitto[300913]: 1798026603: New connection from 192.168.1.1:55610 on port 8883.
+2026-12-23T17:20:03+05:30 arch mosquitto[300913]: 1798026603: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:20:03+05:30 arch mosquitto[300913]: 1798026603: Client 192.168.1.1 [192.168.1.1:55610] disconnected: Protocol error.
+2026-12-23T17:20:28+05:30 arch mosquitto[300913]: 1798026628: New connection from 192.168.1.1:55730 on port 8883.
+2026-12-23T17:20:28+05:30 arch mosquitto[300913]: 1798026628: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:20:28+05:30 arch mosquitto[300913]: 1798026628: Client 192.168.1.1 [192.168.1.1:55730] disconnected: Protocol error.
+2026-12-23T17:20:32+05:30 arch mosquitto[300913]: 1798026632: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:48528] disconnected: connection closed by client.
+2026-12-23T17:20:53+05:30 arch mosquitto[300913]: 1798026653: New connection from 192.168.1.1:55850 on port 8883.
+2026-12-23T17:20:53+05:30 arch mosquitto[300913]: 1798026653: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:20:53+05:30 arch mosquitto[300913]: 1798026653: Client 192.168.1.1 [192.168.1.1:55850] disconnected: Protocol error.
+2026-12-23T17:21:07+05:30 arch mosquitto[300913]: 1798026667: New connection from 192.168.1.1:55970 on port 8883.
+2026-12-23T17:21:08+05:30 arch mosquitto[300913]: 1798026668: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:21:08+05:30 arch mosquitto[300913]: 1798026668: Client 192.168.1.1 [192.168.1.1:55970] disconnected: Protocol error.
+2026-12-23T17:21:42+05:30 arch mosquitto[300913]: 1798026702: New connection from 192.168.1.1:56091 on port 8883.
+2026-12-23T17:21:42+05:30 arch mosquitto[300913]: 1798026702: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:21:42+05:30 arch mosquitto[300913]: 1798026702: Client 192.168.1.1 [192.168.1.1:56091] disconnected: Protocol error.
+2026-12-23T17:21:56+05:30 arch mosquitto[300913]: 1798026716: New connection from 192.168.1.1:56210 on port 8883.
+2026-12-23T17:21:56+05:30 arch mosquitto[300913]: 1798026716: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:21:56+05:30 arch mosquitto[300913]: 1798026716: Client 192.168.1.1 [192.168.1.1:56210] disconnected: Protocol error.
+2026-12-23T17:22:11+05:30 arch mosquitto[300913]: 1798026731: New connection from 192.168.1.1:56330 on port 8883.
+2026-12-23T17:22:11+05:30 arch mosquitto[300913]: 1798026731: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:22:11+05:30 arch mosquitto[300913]: 1798026731: Client 192.168.1.1 [192.168.1.1:56330] disconnected: Protocol error.
+2026-12-23T17:22:34+05:30 arch mosquitto[300913]: 1798026754: New connection from 192.168.1.43:53224 on port 8883.
+2026-12-23T17:22:34+05:30 arch mosquitto[300913]: 1798026754: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:48528] disconnected: session taken over.
+2026-12-23T17:22:34+05:30 arch mosquitto[300913]: 1798026754: New client connected from 192.168.1.43:53224 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T17:22:34+05:30 arch mosquitto[300913]: 1798026754: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:22:36+05:30 arch mosquitto[300913]: 1798026756: New connection from 192.168.1.1:56450 on port 8883.
+2026-12-23T17:22:37+05:30 arch mosquitto[300913]: 1798026757: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:22:37+05:30 arch mosquitto[300913]: 1798026757: Client 192.168.1.1 [192.168.1.1:56450] disconnected: Protocol error.
+2026-12-23T17:23:02+05:30 arch mosquitto[300913]: 1798026782: New connection from 192.168.1.1:56570 on port 8883.
+2026-12-23T17:23:02+05:30 arch mosquitto[300913]: 1798026782: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:23:02+05:30 arch mosquitto[300913]: 1798026782: Client 192.168.1.1 [192.168.1.1:56570] disconnected: Protocol error.
+2026-12-23T17:23:17+05:30 arch mosquitto[300913]: 1798026797: New connection from 192.168.1.1:56690 on port 8883.
+2026-12-23T17:23:17+05:30 arch mosquitto[300913]: 1798026797: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:23:17+05:30 arch mosquitto[300913]: 1798026797: Client 192.168.1.1 [192.168.1.1:56690] disconnected: Protocol error.
+2026-12-23T17:23:41+05:30 arch mosquitto[300913]: 1798026821: New connection from 192.168.1.1:56810 on port 8883.
+2026-12-23T17:23:42+05:30 arch mosquitto[300913]: 1798026822: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:23:42+05:30 arch mosquitto[300913]: 1798026822: Client 192.168.1.1 [192.168.1.1:56810] disconnected: Protocol error.
+2026-12-23T17:24:16+05:30 arch mosquitto[300913]: 1798026856: New connection from 192.168.1.1:56930 on port 8883.
+2026-12-23T17:24:16+05:30 arch mosquitto[300913]: 1798026856: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:24:16+05:30 arch mosquitto[300913]: 1798026856: Client 192.168.1.1 [192.168.1.1:56930] disconnected: Protocol error.
+2026-12-23T17:24:31+05:30 arch mosquitto[300913]: 1798026871: New connection from 192.168.1.1:57050 on port 8883.
+2026-12-23T17:24:31+05:30 arch mosquitto[300913]: 1798026871: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:24:31+05:30 arch mosquitto[300913]: 1798026871: Client 192.168.1.1 [192.168.1.1:57050] disconnected: Protocol error.
+2026-12-23T17:24:46+05:30 arch mosquitto[300913]: 1798026886: New connection from 192.168.1.1:57170 on port 8883.
+2026-12-23T17:24:46+05:30 arch mosquitto[300913]: 1798026886: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:24:46+05:30 arch mosquitto[300913]: 1798026886: Client 192.168.1.1 [192.168.1.1:57170] disconnected: Protocol error.
+2026-12-23T17:25:12+05:30 arch mosquitto[300913]: 1798026912: New connection from 192.168.1.1:57290 on port 8883.
+2026-12-23T17:25:12+05:30 arch mosquitto[300913]: 1798026912: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:25:12+05:30 arch mosquitto[300913]: 1798026912: Client 192.168.1.1 [192.168.1.1:57290] disconnected: Protocol error.
+2026-12-23T17:25:37+05:30 arch mosquitto[300913]: 1798026937: New connection from 192.168.1.1:57410 on port 8883.
+2026-12-23T17:25:37+05:30 arch mosquitto[300913]: 1798026937: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:25:37+05:30 arch mosquitto[300913]: 1798026937: Client 192.168.1.1 [192.168.1.1:57410] disconnected: Protocol error.
+2026-12-23T17:25:52+05:30 arch mosquitto[300913]: 1798026952: New connection from 192.168.1.1:57530 on port 8883.
+2026-12-23T17:25:52+05:30 arch mosquitto[300913]: 1798026952: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:25:52+05:30 arch mosquitto[300913]: 1798026952: Client 192.168.1.1 [192.168.1.1:57530] disconnected: Protocol error.
+2026-12-23T17:26:17+05:30 arch mosquitto[300913]: 1798026977: New connection from 192.168.1.1:57650 on port 8883.
+2026-12-23T17:26:17+05:30 arch mosquitto[300913]: 1798026977: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:26:17+05:30 arch mosquitto[300913]: 1798026977: Client 192.168.1.1 [192.168.1.1:57650] disconnected: Protocol error.
+2026-12-23T17:26:32+05:30 arch mosquitto[300913]: 1798026992: New connection from 192.168.1.1:57770 on port 8883.
+2026-12-23T17:26:32+05:30 arch mosquitto[300913]: 1798026992: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:26:32+05:30 arch mosquitto[300913]: 1798026992: Client 192.168.1.1 [192.168.1.1:57770] disconnected: Protocol error.
+2026-12-23T17:26:57+05:30 arch mosquitto[300913]: 1798027017: New connection from 192.168.1.1:57890 on port 8883.
+2026-12-23T17:26:57+05:30 arch mosquitto[300913]: 1798027017: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:26:57+05:30 arch mosquitto[300913]: 1798027017: Client 192.168.1.1 [192.168.1.1:57890] disconnected: Protocol error.
+2026-12-23T17:27:21+05:30 arch mosquitto[300913]: 1798027041: New connection from 192.168.1.1:58010 on port 8883.
+2026-12-23T17:27:21+05:30 arch mosquitto[300913]: 1798027041: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:27:21+05:30 arch mosquitto[300913]: 1798027041: Client 192.168.1.1 [192.168.1.1:58010] disconnected: Protocol error.
+2026-12-23T17:27:36+05:30 arch mosquitto[300913]: 1798027056: New connection from 192.168.1.1:58130 on port 8883.
+2026-12-23T17:27:36+05:30 arch mosquitto[300913]: 1798027056: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:27:36+05:30 arch mosquitto[300913]: 1798027056: Client 192.168.1.1 [192.168.1.1:58130] disconnected: Protocol error.
+2026-12-23T17:27:56+05:30 arch mosquitto[300913]: 1798027076: New connection from 192.168.1.1:58250 on port 8883.
+2026-12-23T17:27:56+05:30 arch mosquitto[300913]: 1798027076: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:27:56+05:30 arch mosquitto[300913]: 1798027076: Client 192.168.1.1 [192.168.1.1:58250] disconnected: Protocol error.
+2026-12-23T17:28:21+05:30 arch mosquitto[300913]: 1798027101: New connection from 192.168.1.1:58370 on port 8883.
+2026-12-23T17:28:21+05:30 arch mosquitto[300913]: 1798027101: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:28:21+05:30 arch mosquitto[300913]: 1798027101: Client 192.168.1.1 [192.168.1.1:58370] disconnected: Protocol error.
+2026-12-23T17:28:46+05:30 arch mosquitto[300913]: 1798027126: New connection from 192.168.1.1:58490 on port 8883.
+2026-12-23T17:28:46+05:30 arch mosquitto[300913]: 1798027126: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:28:46+05:30 arch mosquitto[300913]: 1798027126: Client 192.168.1.1 [192.168.1.1:58490] disconnected: Protocol error.
+2026-12-23T17:29:11+05:30 arch mosquitto[300913]: 1798027151: New connection from 192.168.1.1:58610 on port 8883.
+2026-12-23T17:29:11+05:30 arch mosquitto[300913]: 1798027151: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:29:11+05:30 arch mosquitto[300913]: 1798027151: Client 192.168.1.1 [192.168.1.1:58610] disconnected: Protocol error.
+2026-12-23T17:29:26+05:30 arch mosquitto[300913]: 1798027166: New connection from 192.168.1.1:58730 on port 8883.
+2026-12-23T17:29:26+05:30 arch mosquitto[300913]: 1798027166: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:29:26+05:30 arch mosquitto[300913]: 1798027166: Client 192.168.1.1 [192.168.1.1:58730] disconnected: Protocol error.
+2026-12-23T17:29:48+05:30 arch mosquitto[300913]: 1798027188: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:53224] disconnected.
+2026-12-23T17:29:51+05:30 arch mosquitto[300913]: 1798027191: New connection from 192.168.1.1:58850 on port 8883.
+2026-12-23T17:29:51+05:30 arch mosquitto[300913]: 1798027191: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:29:51+05:30 arch mosquitto[300913]: 1798027191: Client 192.168.1.1 [192.168.1.1:58850] disconnected: Protocol error.
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: New connection from 192.168.1.1:58970 on port 8883.
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: Client 192.168.1.1 [192.168.1.1:58970] disconnected: Protocol error.
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: New connection from 192.168.1.43:49974 on port 8883.
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:53224] disconnected: session taken over.
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: New client connected from 192.168.1.43:49974 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T17:30:06+05:30 arch mosquitto[300913]: 1798027206: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:30:31+05:30 arch mosquitto[300913]: 1798027231: New connection from 192.168.1.1:59090 on port 8883.
+2026-12-23T17:30:31+05:30 arch mosquitto[300913]: 1798027231: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:30:31+05:30 arch mosquitto[300913]: 1798027231: Client 192.168.1.1 [192.168.1.1:59090] disconnected: Protocol error.
+2026-12-23T17:30:56+05:30 arch mosquitto[300913]: 1798027256: New connection from 192.168.1.1:59210 on port 8883.
+2026-12-23T17:30:56+05:30 arch mosquitto[300913]: 1798027256: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:30:56+05:30 arch mosquitto[300913]: 1798027256: Client 192.168.1.1 [192.168.1.1:59210] disconnected: Protocol error.
+2026-12-23T17:31:10+05:30 arch mosquitto[300913]: 1798027270: New connection from 192.168.1.1:59330 on port 8883.
+2026-12-23T17:31:10+05:30 arch mosquitto[300913]: 1798027270: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:31:10+05:30 arch mosquitto[300913]: 1798027270: Client 192.168.1.1 [192.168.1.1:59330] disconnected: Protocol error.
+2026-12-23T17:31:45+05:30 arch mosquitto[300913]: 1798027305: New connection from 192.168.1.1:59450 on port 8883.
+2026-12-23T17:31:45+05:30 arch mosquitto[300913]: 1798027305: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:31:45+05:30 arch mosquitto[300913]: 1798027305: Client 192.168.1.1 [192.168.1.1:59450] disconnected: Protocol error.
+2026-12-23T17:32:00+05:30 arch mosquitto[300913]: 1798027320: New connection from 192.168.1.1:59570 on port 8883.
+2026-12-23T17:32:00+05:30 arch mosquitto[300913]: 1798027320: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:32:00+05:30 arch mosquitto[300913]: 1798027320: Client 192.168.1.1 [192.168.1.1:59570] disconnected: Protocol error.
+2026-12-23T17:32:15+05:30 arch mosquitto[300913]: 1798027335: New connection from 192.168.1.1:59690 on port 8883.
+2026-12-23T17:32:15+05:30 arch mosquitto[300913]: 1798027335: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:32:15+05:30 arch mosquitto[300913]: 1798027335: Client 192.168.1.1 [192.168.1.1:59690] disconnected: Protocol error.
+2026-12-23T17:32:40+05:30 arch mosquitto[300913]: 1798027360: New connection from 192.168.1.1:59810 on port 8883.
+2026-12-23T17:32:40+05:30 arch mosquitto[300913]: 1798027360: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:32:40+05:30 arch mosquitto[300913]: 1798027360: Client 192.168.1.1 [192.168.1.1:59810] disconnected: Protocol error.
+2026-12-23T17:33:05+05:30 arch mosquitto[300913]: 1798027385: New connection from 192.168.1.1:59930 on port 8883.
+2026-12-23T17:33:05+05:30 arch mosquitto[300913]: 1798027385: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:33:05+05:30 arch mosquitto[300913]: 1798027385: Client 192.168.1.1 [192.168.1.1:59930] disconnected: Protocol error.
+2026-12-23T17:33:19+05:30 arch mosquitto[300913]: 1798027399: New connection from 192.168.1.1:60050 on port 8883.
+2026-12-23T17:33:19+05:30 arch mosquitto[300913]: 1798027399: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:33:19+05:30 arch mosquitto[300913]: 1798027399: Client 192.168.1.1 [192.168.1.1:60050] disconnected: Protocol error.
+2026-12-23T17:33:33+05:30 arch mosquitto[300913]: 1798027413: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:49974] disconnected: connection closed by client.
+2026-12-23T17:33:44+05:30 arch mosquitto[300913]: 1798027424: New connection from 192.168.1.1:60170 on port 8883.
+2026-12-23T17:33:44+05:30 arch mosquitto[300913]: 1798027424: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:33:44+05:30 arch mosquitto[300913]: 1798027424: Client 192.168.1.1 [192.168.1.1:60170] disconnected: Protocol error.
+2026-12-23T17:34:16+05:30 arch mosquitto[300913]: 1798027456: Saving in-memory database to /var/lib/mosquitto//mosquitto.db.
+2026-12-23T17:34:19+05:30 arch mosquitto[300913]: 1798027459: New connection from 192.168.1.1:60290 on port 8883.
+2026-12-23T17:34:19+05:30 arch mosquitto[300913]: 1798027459: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:34:19+05:30 arch mosquitto[300913]: 1798027459: Client 192.168.1.1 [192.168.1.1:60290] disconnected: Protocol error.
+2026-12-23T17:34:33+05:30 arch mosquitto[300913]: 1798027473: New connection from 192.168.1.1:60410 on port 8883.
+2026-12-23T17:34:33+05:30 arch mosquitto[300913]: 1798027473: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:34:33+05:30 arch mosquitto[300913]: 1798027473: Client 192.168.1.1 [192.168.1.1:60410] disconnected: Protocol error.
+2026-12-23T17:34:34+05:30 arch mosquitto[300913]: 1798027474: New connection from 192.168.1.43:58432 on port 8883.
+2026-12-23T17:34:34+05:30 arch mosquitto[300913]: 1798027474: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 [192.168.1.43:49974] disconnected: session taken over.
+2026-12-23T17:34:34+05:30 arch mosquitto[300913]: 1798027474: New client connected from 192.168.1.43:58432 as android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 (p4, c0, k30, u'android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34').
+2026-12-23T17:34:34+05:30 arch mosquitto[300913]: 1798027474: Client android-ad6c6d5f-dc6a-4fab-8bfa-c4467b38eb34 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:34:48+05:30 arch mosquitto[300913]: 1798027488: New connection from 192.168.1.1:60530 on port 8883.
+2026-12-23T17:34:48+05:30 arch mosquitto[300913]: 1798027488: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:34:48+05:30 arch mosquitto[300913]: 1798027488: Client 192.168.1.1 [192.168.1.1:60530] disconnected: Protocol error.
+2026-12-23T17:35:13+05:30 arch mosquitto[300913]: 1798027513: New connection from 192.168.1.1:60650 on port 8883.
+2026-12-23T17:35:13+05:30 arch mosquitto[300913]: 1798027513: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:35:13+05:30 arch mosquitto[300913]: 1798027513: Client 192.168.1.1 [192.168.1.1:60650] disconnected: Protocol error.
+2026-12-23T17:35:38+05:30 arch mosquitto[300913]: 1798027538: New connection from 192.168.1.1:60770 on port 8883.
+2026-12-23T17:35:38+05:30 arch mosquitto[300913]: 1798027538: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:35:38+05:30 arch mosquitto[300913]: 1798027538: Client 192.168.1.1 [192.168.1.1:60770] disconnected: Protocol error.
+2026-12-23T17:35:54+05:30 arch mosquitto[300913]: 1798027554: New connection from 192.168.1.1:60890 on port 8883.
+2026-12-23T17:35:54+05:30 arch mosquitto[300913]: 1798027554: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:35:54+05:30 arch mosquitto[300913]: 1798027554: Client 192.168.1.1 [192.168.1.1:60890] disconnected: Protocol error.
+2026-12-23T17:36:15+05:30 arch mosquitto[300913]: 1798027575: Expiring client linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 due to timeout.
+2026-12-23T17:36:19+05:30 arch mosquitto[300913]: 1798027579: New connection from 192.168.1.1:32778 on port 8883.
+2026-12-23T17:36:19+05:30 arch mosquitto[300913]: 1798027579: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:36:19+05:30 arch mosquitto[300913]: 1798027579: Client 192.168.1.1 [192.168.1.1:32778] disconnected: Protocol error.
+2026-12-23T17:36:34+05:30 arch mosquitto[300913]: 1798027594: New connection from 192.168.1.1:32898 on port 8883.
+2026-12-23T17:36:34+05:30 arch mosquitto[300913]: 1798027594: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:36:34+05:30 arch mosquitto[300913]: 1798027594: Client 192.168.1.1 [192.168.1.1:32898] disconnected: Protocol error.
+2026-12-23T17:36:51+05:30 arch mosquitto[300913]: 1798027611: Expiring client android-eebb7cfd-9b8a-457e-ab36-a69b163c83ae due to timeout.
+2026-12-23T17:36:59+05:30 arch mosquitto[300913]: 1798027619: New connection from 192.168.1.1:33018 on port 8883.
+2026-12-23T17:36:59+05:30 arch mosquitto[300913]: 1798027619: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:36:59+05:30 arch mosquitto[300913]: 1798027619: Client 192.168.1.1 [192.168.1.1:33018] disconnected: Protocol error.
+2026-12-23T17:37:24+05:30 arch mosquitto[300913]: 1798027644: New connection from 192.168.1.1:33138 on port 8883.
+2026-12-23T17:37:24+05:30 arch mosquitto[300913]: 1798027644: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:37:24+05:30 arch mosquitto[300913]: 1798027644: Client 192.168.1.1 [192.168.1.1:33138] disconnected: Protocol error.
+2026-12-23T17:37:39+05:30 arch mosquitto[300913]: 1798027659: New connection from 192.168.1.1:33258 on port 8883.
+2026-12-23T17:37:39+05:30 arch mosquitto[300913]: 1798027659: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:37:39+05:30 arch mosquitto[300913]: 1798027659: Client 192.168.1.1 [192.168.1.1:33258] disconnected: Protocol error.
+2026-12-23T17:38:14+05:30 arch mosquitto[300913]: 1798027694: New connection from 192.168.1.1:33378 on port 8883.
+2026-12-23T17:38:14+05:30 arch mosquitto[300913]: 1798027694: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:38:14+05:30 arch mosquitto[300913]: 1798027694: Client 192.168.1.1 [192.168.1.1:33378] disconnected: Protocol error.
+2026-12-23T17:38:18+05:30 arch mosquitto[300913]: 1798027698: New connection from 127.0.0.1:42080 on port 1883.
+2026-12-23T17:38:18+05:30 arch mosquitto[300913]: 1798027698: Client auto-5B991DAC-A717-1082-B762-3B705C3C2E63 [127.0.0.1:42080] disconnected: not authorised.
+2026-12-23T17:38:29+05:30 arch mosquitto[300913]: 1798027709: New connection from 192.168.1.1:33498 on port 8883.
+2026-12-23T17:38:29+05:30 arch mosquitto[300913]: 1798027709: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:38:29+05:30 arch mosquitto[300913]: 1798027709: Client 192.168.1.1 [192.168.1.1:33498] disconnected: Protocol error.
+2026-12-23T17:38:43+05:30 arch mosquitto[300913]: 1798027723: New connection from 192.168.1.1:33618 on port 8883.
+2026-12-23T17:38:43+05:30 arch mosquitto[300913]: 1798027723: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:38:43+05:30 arch mosquitto[300913]: 1798027723: Client 192.168.1.1 [192.168.1.1:33618] disconnected: Protocol error.
+2026-12-23T17:39:08+05:30 arch mosquitto[300913]: 1798027748: New connection from 192.168.1.1:33738 on port 8883.
+2026-12-23T17:39:08+05:30 arch mosquitto[300913]: 1798027748: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:39:08+05:30 arch mosquitto[300913]: 1798027748: Client 192.168.1.1 [192.168.1.1:33738] disconnected: Protocol error.
+2026-12-23T17:39:33+05:30 arch mosquitto[300913]: 1798027773: New connection from 192.168.1.1:33858 on port 8883.
+2026-12-23T17:39:33+05:30 arch mosquitto[300913]: 1798027773: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:39:33+05:30 arch mosquitto[300913]: 1798027773: Client 192.168.1.1 [192.168.1.1:33858] disconnected: Protocol error.
+2026-12-23T17:39:36+05:30 arch mosquitto[300913]: 1798027776: New connection from 127.0.0.1:43726 on port 1883.
+2026-12-23T17:39:36+05:30 arch mosquitto[300913]: 1798027776: New client connected from 127.0.0.1:43726 as auto-3D870387-2866-AB7A-2A79-8D4038878ABA (p4, c1, k60, u'phoenix-core').
+2026-12-23T17:39:47+05:30 arch mosquitto[300913]: 1798027787: New connection from 192.168.1.1:33978 on port 8883.
+2026-12-23T17:39:47+05:30 arch mosquitto[300913]: 1798027787: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:39:47+05:30 arch mosquitto[300913]: 1798027787: Client 192.168.1.1 [192.168.1.1:33978] disconnected: Protocol error.
+2026-12-23T17:40:00+05:30 arch mosquitto[300913]: 1798027800: Client auto-3D870387-2866-AB7A-2A79-8D4038878ABA [127.0.0.1:43726] disconnected.
+2026-12-23T17:40:08+05:30 arch mosquitto[300913]: 1798027808: New connection from 192.168.1.1:34098 on port 8883.
+2026-12-23T17:40:08+05:30 arch mosquitto[300913]: 1798027808: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:40:08+05:30 arch mosquitto[300913]: 1798027808: Client 192.168.1.1 [192.168.1.1:34098] disconnected: Protocol error.
+2026-12-23T17:40:30+05:30 arch mosquitto[300913]: 1798027830: New connection from 192.168.1.1:34218 on port 8883.
+2026-12-23T17:40:30+05:30 arch mosquitto[300913]: 1798027830: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:40:30+05:30 arch mosquitto[300913]: 1798027830: Client 192.168.1.1 [192.168.1.1:34218] disconnected: Protocol error.
+2026-12-23T17:40:40+05:30 arch mosquitto[300913]: 1798027840: New connection from 127.0.0.1:48294 on port 1883.
+2026-12-23T17:40:40+05:30 arch mosquitto[300913]: 1798027840: New client connected from 127.0.0.1:48294 as auto-BEB869E3-341A-2CA0-EB82-2263F84431A7 (p4, c1, k60, u'phoenix-core').
+2026-12-23T17:40:40+05:30 arch mosquitto[300913]: 1798027840: Client auto-BEB869E3-341A-2CA0-EB82-2263F84431A7 [127.0.0.1:48294] disconnected: connection closed by client.
+2026-12-23T17:40:51+05:30 arch mosquitto[300913]: 1798027851: New connection from 192.168.1.1:34338 on port 8883.
+2026-12-23T17:40:51+05:30 arch mosquitto[300913]: 1798027851: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:40:51+05:30 arch mosquitto[300913]: 1798027851: Client 192.168.1.1 [192.168.1.1:34338] disconnected: Protocol error.
+2026-12-23T17:41:13+05:30 arch mosquitto[300913]: 1798027873: New connection from 192.168.1.1:34458 on port 8883.
+2026-12-23T17:41:13+05:30 arch mosquitto[300913]: 1798027873: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:41:13+05:30 arch mosquitto[300913]: 1798027873: Client 192.168.1.1 [192.168.1.1:34458] disconnected: Protocol error.
+2026-12-23T17:41:34+05:30 arch mosquitto[300913]: 1798027894: New connection from 192.168.1.1:34578 on port 8883.
+2026-12-23T17:41:34+05:30 arch mosquitto[300913]: 1798027894: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:41:34+05:30 arch mosquitto[300913]: 1798027894: Client 192.168.1.1 [192.168.1.1:34578] disconnected: Protocol error.
+2026-12-23T17:41:56+05:30 arch mosquitto[300913]: 1798027916: New connection from 192.168.1.1:34698 on port 8883.
+2026-12-23T17:41:56+05:30 arch mosquitto[300913]: 1798027916: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:41:56+05:30 arch mosquitto[300913]: 1798027916: Client 192.168.1.1 [192.168.1.1:34698] disconnected: Protocol error.
+2026-12-23T17:42:18+05:30 arch mosquitto[300913]: 1798027938: New connection from 192.168.1.1:34818 on port 8883.
+2026-12-23T17:42:18+05:30 arch mosquitto[300913]: 1798027938: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:42:18+05:30 arch mosquitto[300913]: 1798027938: Client 192.168.1.1 [192.168.1.1:34818] disconnected: Protocol error.
+2026-12-23T17:42:38+05:30 arch mosquitto[300913]: 1798027958: New connection from 127.0.0.1:46220 on port 1883.
+2026-12-23T17:42:38+05:30 arch mosquitto[300913]: 1798027958: New client connected from 127.0.0.1:46220 as auto-7CDD45FA-114A-1EB3-80D8-A35F711B8176 (p4, c1, k60, u'phoenix-core').
+2026-12-23T17:42:43+05:30 arch mosquitto[300913]: 1798027963: New connection from 192.168.1.1:34938 on port 8883.
+2026-12-23T17:42:43+05:30 arch mosquitto[300913]: 1798027963: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:42:43+05:30 arch mosquitto[300913]: 1798027963: Client 192.168.1.1 [192.168.1.1:34938] disconnected: Protocol error.
+2026-12-23T17:42:49+05:30 arch mosquitto[300913]: 1798027969: Client auto-7CDD45FA-114A-1EB3-80D8-A35F711B8176 [127.0.0.1:46220] disconnected.
+2026-12-23T17:43:18+05:30 arch mosquitto[300913]: 1798027998: New connection from 192.168.1.1:35058 on port 8883.
+2026-12-23T17:43:18+05:30 arch mosquitto[300913]: 1798027998: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:43:18+05:30 arch mosquitto[300913]: 1798027998: Client 192.168.1.1 [192.168.1.1:35058] disconnected: Protocol error.
+2026-12-23T17:43:24+05:30 arch mosquitto[300913]: 1798028004: New connection from 127.0.0.1:33438 on port 1883.
+2026-12-23T17:43:24+05:30 arch mosquitto[300913]: 1798028004: New client connected from 127.0.0.1:33438 as auto-1EDABF07-1A50-8288-814E-EF457A047A22 (p4, c1, k60, u'phoenix-core').
+2026-12-23T17:43:24+05:30 arch mosquitto[300913]: 1798028004: Client auto-1EDABF07-1A50-8288-814E-EF457A047A22 [127.0.0.1:33438] disconnected: connection closed by client.
+2026-12-23T17:43:33+05:30 arch mosquitto[300913]: 1798028013: New connection from 192.168.1.1:35178 on port 8883.
+2026-12-23T17:43:33+05:30 arch mosquitto[300913]: 1798028013: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:43:33+05:30 arch mosquitto[300913]: 1798028013: Client 192.168.1.1 [192.168.1.1:35178] disconnected: Protocol error.
+2026-12-23T17:43:47+05:30 arch mosquitto[300913]: 1798028027: New connection from 192.168.1.1:35298 on port 8883.
+2026-12-23T17:43:47+05:30 arch mosquitto[300913]: 1798028027: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:43:47+05:30 arch mosquitto[300913]: 1798028027: Client 192.168.1.1 [192.168.1.1:35298] disconnected: Protocol error.
+2026-12-23T17:44:12+05:30 arch mosquitto[300913]: 1798028052: New connection from 192.168.1.1:35418 on port 8883.
+2026-12-23T17:44:12+05:30 arch mosquitto[300913]: 1798028052: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:44:12+05:30 arch mosquitto[300913]: 1798028052: Client 192.168.1.1 [192.168.1.1:35418] disconnected: Protocol error.
+2026-12-23T17:44:37+05:30 arch mosquitto[300913]: 1798028077: New connection from 192.168.1.1:35538 on port 8883.
+2026-12-23T17:44:37+05:30 arch mosquitto[300913]: 1798028077: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:44:37+05:30 arch mosquitto[300913]: 1798028077: Client 192.168.1.1 [192.168.1.1:35538] disconnected: Protocol error.
+2026-12-23T17:44:52+05:30 arch mosquitto[300913]: 1798028092: New connection from 192.168.1.1:35658 on port 8883.
+2026-12-23T17:44:52+05:30 arch mosquitto[300913]: 1798028092: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:44:52+05:30 arch mosquitto[300913]: 1798028092: Client 192.168.1.1 [192.168.1.1:35658] disconnected: Protocol error.
+2026-12-23T17:45:17+05:30 arch mosquitto[300913]: 1798028117: New connection from 192.168.1.1:35778 on port 8883.
+2026-12-23T17:45:17+05:30 arch mosquitto[300913]: 1798028117: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:45:17+05:30 arch mosquitto[300913]: 1798028117: Client 192.168.1.1 [192.168.1.1:35778] disconnected: Protocol error.
+2026-12-23T17:45:32+05:30 arch mosquitto[300913]: 1798028132: New connection from 192.168.1.1:35898 on port 8883.
+2026-12-23T17:45:36+05:30 arch mosquitto[300913]: 1798028136: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:45:36+05:30 arch mosquitto[300913]: 1798028136: Client 192.168.1.1 [192.168.1.1:35898] disconnected: Protocol error.
+2026-12-23T17:45:53+05:30 arch mosquitto[300913]: 1798028153: New connection from 192.168.1.44:60472 on port 8883.
+2026-12-23T17:45:54+05:30 arch mosquitto[300913]: 1798028154: New client connected from 192.168.1.44:60472 as linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 (p4, c0, k30, u'linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478').
+2026-12-23T17:45:54+05:30 arch mosquitto[300913]: 1798028154: Client linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+2026-12-23T17:45:57+05:30 arch mosquitto[300913]: 1798028157: New connection from 192.168.1.1:36018 on port 8883.
+2026-12-23T17:45:57+05:30 arch mosquitto[300913]: 1798028157: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:45:57+05:30 arch mosquitto[300913]: 1798028157: Client 192.168.1.1 [192.168.1.1:36018] disconnected: Protocol error.
+2026-12-23T17:46:22+05:30 arch mosquitto[300913]: 1798028182: New connection from 192.168.1.1:36138 on port 8883.
+2026-12-23T17:46:22+05:30 arch mosquitto[300913]: 1798028182: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:46:22+05:30 arch mosquitto[300913]: 1798028182: Client 192.168.1.1 [192.168.1.1:36138] disconnected: Protocol error.
+2026-12-23T17:46:37+05:30 arch mosquitto[300913]: 1798028197: New connection from 192.168.1.1:36258 on port 8883.
+2026-12-23T17:46:37+05:30 arch mosquitto[300913]: 1798028197: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:46:37+05:30 arch mosquitto[300913]: 1798028197: Client 192.168.1.1 [192.168.1.1:36258] disconnected: Protocol error.
+2026-12-23T17:47:01+05:30 arch mosquitto[300913]: 1798028221: New connection from 192.168.1.1:36378 on port 8883.
+2026-12-23T17:47:02+05:30 arch mosquitto[300913]: 1798028222: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:47:02+05:30 arch mosquitto[300913]: 1798028222: Client 192.168.1.1 [192.168.1.1:36378] disconnected: Protocol error.
+2026-12-23T17:47:07+05:30 arch mosquitto[300913]: 1798028227: Client linux-9ed7a149-f8f6-42f8-8fd6-e3c2607c2478 [192.168.1.44:60472] disconnected.
+2026-12-23T17:47:16+05:30 arch mosquitto[300913]: 1798028236: New connection from 192.168.1.1:36498 on port 8883.
+2026-12-23T17:47:16+05:30 arch mosquitto[300913]: 1798028236: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:47:16+05:30 arch mosquitto[300913]: 1798028236: Client 192.168.1.1 [192.168.1.1:36498] disconnected: Protocol error.
+2026-12-23T17:47:31+05:30 arch mosquitto[300913]: 1798028251: New connection from 192.168.1.1:36618 on port 8883.
+2026-12-23T17:47:31+05:30 arch mosquitto[300913]: 1798028251: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:47:31+05:30 arch mosquitto[300913]: 1798028251: Client 192.168.1.1 [192.168.1.1:36618] disconnected: Protocol error.
+2026-12-23T17:47:46+05:30 arch mosquitto[300913]: 1798028266: New connection from 192.168.1.1:36738 on port 8883.
+2026-12-23T17:47:46+05:30 arch mosquitto[300913]: 1798028266: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:47:46+05:30 arch mosquitto[300913]: 1798028266: Client 192.168.1.1 [192.168.1.1:36738] disconnected: Protocol error.
+2026-12-23T17:48:10+05:30 arch mosquitto[300913]: 1798028290: New connection from 192.168.1.1:36858 on port 8883.
+2026-12-23T17:48:10+05:30 arch mosquitto[300913]: 1798028290: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:48:10+05:30 arch mosquitto[300913]: 1798028290: Client 192.168.1.1 [192.168.1.1:36858] disconnected: Protocol error.
+2026-12-23T17:48:35+05:30 arch mosquitto[300913]: 1798028315: New connection from 192.168.1.1:36978 on port 8883.
+2026-12-23T17:48:35+05:30 arch mosquitto[300913]: 1798028315: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:48:35+05:30 arch mosquitto[300913]: 1798028315: Client 192.168.1.1 [192.168.1.1:36978] disconnected: Protocol error.
+2026-12-23T17:48:50+05:30 arch mosquitto[300913]: 1798028330: New connection from 192.168.1.1:37098 on port 8883.
+2026-12-23T17:48:50+05:30 arch mosquitto[300913]: 1798028330: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:48:50+05:30 arch mosquitto[300913]: 1798028330: Client 192.168.1.1 [192.168.1.1:37098] disconnected: Protocol error.
+2026-12-23T17:49:15+05:30 arch mosquitto[300913]: 1798028355: New connection from 192.168.1.1:37218 on port 8883.
+2026-12-23T17:49:15+05:30 arch mosquitto[300913]: 1798028355: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:49:15+05:30 arch mosquitto[300913]: 1798028355: Client 192.168.1.1 [192.168.1.1:37218] disconnected: Protocol error.
+2026-12-23T17:49:29+05:30 arch mosquitto[300913]: 1798028369: New connection from 192.168.1.1:37338 on port 8883.
+2026-12-23T17:49:39+05:30 arch mosquitto[300913]: 1798028379: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:49:39+05:30 arch mosquitto[300913]: 1798028379: Client 192.168.1.1 [192.168.1.1:37338] disconnected: Protocol error.
+2026-12-23T17:49:55+05:30 arch mosquitto[300913]: 1798028395: New connection from 192.168.1.1:37458 on port 8883.
+2026-12-23T17:49:55+05:30 arch mosquitto[300913]: 1798028395: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:49:55+05:30 arch mosquitto[300913]: 1798028395: Client 192.168.1.1 [192.168.1.1:37458] disconnected: Protocol error.
+2026-12-23T17:50:19+05:30 arch mosquitto[300913]: 1798028419: New connection from 192.168.1.1:37578 on port 8883.
+2026-12-23T17:50:20+05:30 arch mosquitto[300913]: 1798028420: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:50:20+05:30 arch mosquitto[300913]: 1798028420: Client 192.168.1.1 [192.168.1.1:37578] disconnected: Protocol error.
+2026-12-23T17:50:34+05:30 arch mosquitto[300913]: 1798028434: New connection from 192.168.1.1:37698 on port 8883.
+2026-12-23T17:50:34+05:30 arch mosquitto[300913]: 1798028434: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:50:34+05:30 arch mosquitto[300913]: 1798028434: Client 192.168.1.1 [192.168.1.1:37698] disconnected: Protocol error.
+2026-12-23T17:51:09+05:30 arch mosquitto[300913]: 1798028469: New connection from 192.168.1.1:37818 on port 8883.
+2026-12-23T17:51:09+05:30 arch mosquitto[300913]: 1798028469: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:51:09+05:30 arch mosquitto[300913]: 1798028469: Client 192.168.1.1 [192.168.1.1:37818] disconnected: Protocol error.
+2026-12-23T17:51:23+05:30 arch mosquitto[300913]: 1798028483: New connection from 192.168.1.1:37938 on port 8883.
+2026-12-23T17:51:23+05:30 arch mosquitto[300913]: 1798028483: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:51:23+05:30 arch mosquitto[300913]: 1798028483: Client 192.168.1.1 [192.168.1.1:37938] disconnected: Protocol error.
+2026-12-23T17:51:38+05:30 arch mosquitto[300913]: 1798028498: New connection from 192.168.1.1:38058 on port 8883.
+2026-12-23T17:51:38+05:30 arch mosquitto[300913]: 1798028498: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:51:38+05:30 arch mosquitto[300913]: 1798028498: Client 192.168.1.1 [192.168.1.1:38058] disconnected: Protocol error.
+2026-12-23T17:52:03+05:30 arch mosquitto[300913]: 1798028523: New connection from 192.168.1.1:38178 on port 8883.
+2026-12-23T17:52:03+05:30 arch mosquitto[300913]: 1798028523: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:52:03+05:30 arch mosquitto[300913]: 1798028523: Client 192.168.1.1 [192.168.1.1:38178] disconnected: Protocol error.
+2026-12-23T17:52:28+05:30 arch mosquitto[300913]: 1798028548: New connection from 192.168.1.1:38298 on port 8883.
+2026-12-23T17:52:28+05:30 arch mosquitto[300913]: 1798028548: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:52:28+05:30 arch mosquitto[300913]: 1798028548: Client 192.168.1.1 [192.168.1.1:38298] disconnected: Protocol error.
+2026-12-23T17:52:43+05:30 arch mosquitto[300913]: 1798028563: New connection from 192.168.1.1:38418 on port 8883.
+2026-12-23T17:52:43+05:30 arch mosquitto[300913]: 1798028563: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:52:43+05:30 arch mosquitto[300913]: 1798028563: Client 192.168.1.1 [192.168.1.1:38418] disconnected: Protocol error.
+2026-12-23T17:53:08+05:30 arch mosquitto[300913]: 1798028588: New connection from 192.168.1.1:38538 on port 8883.
+2026-12-23T17:53:08+05:30 arch mosquitto[300913]: 1798028588: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:53:08+05:30 arch mosquitto[300913]: 1798028588: Client 192.168.1.1 [192.168.1.1:38538] disconnected: Protocol error.
+2026-12-23T17:53:42+05:30 arch mosquitto[300913]: 1798028622: New connection from 192.168.1.1:38658 on port 8883.
+2026-12-23T17:53:42+05:30 arch mosquitto[300913]: 1798028622: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:53:42+05:30 arch mosquitto[300913]: 1798028622: Client 192.168.1.1 [192.168.1.1:38658] disconnected: Protocol error.
+2026-12-23T17:53:57+05:30 arch mosquitto[300913]: 1798028637: New connection from 192.168.1.1:38778 on port 8883.
+2026-12-23T17:53:57+05:30 arch mosquitto[300913]: 1798028637: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:53:57+05:30 arch mosquitto[300913]: 1798028637: Client 192.168.1.1 [192.168.1.1:38778] disconnected: Protocol error.
+2026-12-23T17:54:11+05:30 arch mosquitto[300913]: 1798028651: New connection from 192.168.1.1:38898 on port 8883.
+2026-12-23T17:54:12+05:30 arch mosquitto[300913]: 1798028652: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:54:12+05:30 arch mosquitto[300913]: 1798028652: Client 192.168.1.1 [192.168.1.1:38898] disconnected: Protocol error.
+2026-12-23T17:54:36+05:30 arch mosquitto[300913]: 1798028676: New connection from 192.168.1.1:39018 on port 8883.
+2026-12-23T17:54:36+05:30 arch mosquitto[300913]: 1798028676: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+2026-12-23T17:54:36+05:30 arch mosquitto[300913]: 1798028676: Client 192.168.1.1 [192.168.1.1:39018] disconnected: Protocol error.
