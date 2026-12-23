@@ -13,8 +13,8 @@ not from memory. Unknown values are written `?`, never guessed.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `control-1` | Core, broker | ? | ? | ? | ? | ? | ? | 21 (?) | ? |
 | `linux-1` | Linux agent | ? | ? | ? | ? | ? | ? | ? | ? |
-| `tablet-a5` | Android agent | ? | ? | ? | ? | ? | Android 5.1 (API 22) | — | Wi-Fi (?) |
-| `phone-a16` | Android agent | ? | ? | ? | ? | ? | Android 16 (API 36) | — | Wi-Fi (?) |
+| `tablet-a5` | Android agent | Samsung SM-T285M (?) | ?, armeabi-v7a | 4 | 1416 MB | ? | Android 5.1.1 (API 22) | — | Wi-Fi, 2.4 GHz |
+| `phone-a16` | Android agent | Samsung Galaxy S23+, SM-S916B (?) | ?, arm64-v8a | 8 | 7072 MB | ? | Android 17 (API 37) since December 2026, before that Android 16 (API 36) | — | Wi-Fi (?) |
 
 Roles: **Core, broker** runs Phoenix Core and Mosquitto (and, in comparisons, the other
 systems' control planes); **Linux agent** and **Android agent** run a Phoenix agent (and, for

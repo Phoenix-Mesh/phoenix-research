@@ -9,45 +9,50 @@ entry, dated.
 `<date>-<experiment>-<nn>`, for example `2027-02-20-placement-03`: the date the run started,
 the experiment name from the list below, and a two-digit counter per experiment and day.
 
-| Experiment name | What it runs |
-| --- | --- |
-| `validation` | An agent's validation runbook on real devices |
-| `tracer-spike`, `orchestrator-spike` | Time-boxed investigations before the experiments |
-| `overhead` | Idle and loaded CPU, memory and network cost of each system |
-| `placement` | Placement policies compared on the same workload mixes |
-| `latency` | Task latency under emulated network delay and loss |
-| `patterns` | Design-pattern detection on traces of a running Core |
-| `resilience` | Detection of and recovery from a failed worker |
-| `workflows` | Multi-task workflows under each placement policy |
-| `reach` | Which devices each system can use at all |
+| Experiment name                      | What it runs                                                |
+| ------------------------------------ | ----------------------------------------------------------- |
+| `validation`                         | An agent's validation runbook on real devices               |
+| `tracer-spike`, `orchestrator-spike` | Time-boxed investigations before the experiments            |
+| `overhead`                           | Idle and loaded CPU, memory and network cost of each system |
+| `placement`                          | Placement policies compared on the same workload mixes      |
+| `latency`                            | Task latency under emulated network delay and loss          |
+| `patterns`                           | Design-pattern detection on traces of a running Core        |
+| `resilience`                         | Detection of and recovery from a failed worker              |
+| `workflows`                          | Multi-task workflows under each placement policy            |
+| `reach`                              | Which devices each system can use at all                    |
 
 ## What an entry records
 
-| Field | Contents |
-| --- | --- |
-| Run id | As above; the raw data is in `data/raw/<run-id>/` |
-| Date | Start date (and time, for experiments) |
-| Operator | Who ran it |
-| Components | Tag or commit of Core, each agent, this repository, and any other system, with its version |
-| Configuration | Path of the configuration file in `record/runs/` |
-| Devices | Names from [testbed.md](testbed.md); say when agents are emulated |
-| Issue | The issue the run belongs to, in full (`Phoenix-Mesh/<repo>#<n>`) |
-| Outcome | Short result, and anything unusual: interruptions, retries, devices that misbehaved |
+| Field         | Contents                                                                                   |
+| ------------- | ------------------------------------------------------------------------------------------ |
+| Run id        | As above; the raw data is in `data/raw/<run-id>/`                                          |
+| Date          | Start date (and time, for experiments)                                                     |
+| Operator      | Who ran it                                                                                 |
+| Components    | Tag or commit of Core, each agent, this repository, and any other system, with its version |
+| Configuration | Path of the configuration file in `record/runs/`                                           |
+| Devices       | Names from [testbed.md](testbed.md); say when agents are emulated                          |
+| Issue         | The issue the run belongs to, in full (`Phoenix-Mesh/phoenix-android-agent#16`)            |
+| Outcome       | Short result, and anything unusual: interruptions, retries, devices that misbehaved        |
 
 Runs done before this log existed are added as **reconstructed**: their fields come from
 runbooks, changelogs and pull requests, and anything those sources do not say is written `?`.
 
 ## Log
 
-| Run id | Date | Operator | Components | Configuration | Devices | Issue | Outcome |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| `2026-10-28-validation-01` | ≤ 2026-10-28, reconstructed | ? | Core `main` before v0.3.0 (after 6df2aae); android-agent v0.3.0 candidate (after bcac4b1); Mosquitto ? | none (options typed by hand) | `control-1`, `tablet-a5`, `phone-a16` | Phoenix-Mesh/phoenix#23 | Android agent over MQTT/TLS validated on both devices; per-scenario evidence not recorded |
-| `2026-10-28-validation-02` | ≤ 2026-10-28, reconstructed | ? | Core `main` before v0.3.0 (after 6df2aae); linux-agent v0.3.0 (fb617b8); android-agent v0.3.0 candidate; Mosquitto ? | none (options typed by hand) | `control-1`, `linux-1`, one Android device (?) | Phoenix-Mesh/phoenix#24 | 10 of 14 scenarios PASS; 2 PARTIAL, 2 NOT VERIFIED |
-| `2026-12-20-validation-01` | 2026-12-20 | alverok | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; Arch Linux kernel 7.3.9-arch1-1; phoenix-research `61a9cfd` | `record/runs/2026-12-linux-validation.md`; Core timeout 12 s (default) | `control-1`, `linux-1` | Phoenix-Mesh/phoenix-linux-agent#8 | PASS: scenarios 1–3, 5–8, 9a, 10a, 11 steps 1–4. Authentication rejection, registration, execution, timeout and Core-side recovery validated. Task-006 deliberately terminated with SIGKILL. |
-| `2026-12-21-crash-reconciliation-01` | 2026-12-21 | alverok | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Android agent 0.3.0; Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `61a9cfd` | `record/runs/2026-12-linux-validation.md`; Core timeout 180 s | `control-1`, `linux-1`, `tablet-a5` | Phoenix-Mesh/phoenix-linux-agent#8 | PASS: scenarios 9b, 10b, 11 on another node, 14. Linux crash reconciled; task recovered successfully on Android; multi-node scheduling validated. |
-| `2026-12-22-linux-matrix-01` | 2026-12-22 | alverok | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; Arch Linux kernel 7.3.9-arch1-1; phoenix-research `61a9cfd` | `record/runs/2026-12-linux-validation.md`; Core timeout 12 s (default) | `control-1`, `linux-1` | Phoenix-Mesh/phoenix-linux-agent#8 | PASS: scenarios 4, 12, 13. Telemetry cross-check, duplicate task suppression and duplicate result rejection validated. |
-| `2026-12-22-interruption-recovery-02` | 2026-12-22 | alverok | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Android agent 0.3.0; Mosquitto 2.1.2; OpenJDK 21.0.13.1; Arch Linux kernel 7.3.9-arch1-1; phoenix-research `61a9cfd` | `record/runs/2026-12-linux-validation.md`; Core timeout 60 s | `control-1`, `linux-1`, `tablet-a5` | Phoenix-Mesh/phoenix-linux-agent#8 | PASS: scenario 11 step 5 and scenario 14. Task-002 attempt 1 timed out; agent returned, attempt 2 succeeded on Linux. Two-node placement evaluated Linux and Android. |
-| `2026-12-22-interruption-recovery-01` | 2026-12-22 | alverok | Core 0.3.0; Linux agent 0.3.0; Mosquitto 2.1.2; phoenix-research `61a9cfd` | `record/runs/2026-12-linux-validation.md`; 30 s validation hold against the 12 s Core timeout | `control-1`, `linux-1` | Phoenix-Mesh/phoenix-linux-agent#8 | DISCARDED: Core gave up before the agent was killed. Retained in the record for experiment history; not cited as validation evidence. |
+| Run id                                | Date                        | Operator | Components                                                                                                                                                                                     | Configuration                                                                                 | Devices                                        | Issue                                 | Outcome                                                                                                                                                                                      |
+| ------------------------------------- | --------------------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `2026-10-28-validation-01`            | ≤ 2026-10-28, reconstructed | ?        | Core `main` before v0.3.0 (after 6df2aae); android-agent v0.3.0 candidate (after bcac4b1); Mosquitto ?                                                                                         | none (options typed by hand)                                                                  | `control-1`, `tablet-a5`, `phone-a16`          | Phoenix-Mesh/phoenix#23               | Android agent over MQTT/TLS validated on both devices; per-scenario evidence not recorded                                                                                                    |
+| `2026-10-28-validation-02`            | ≤ 2026-10-28, reconstructed | ?        | Core `main` before v0.3.0 (after 6df2aae); linux-agent v0.3.0 (fb617b8); android-agent v0.3.0 candidate; Mosquitto ?                                                                           | none (options typed by hand)                                                                  | `control-1`, `linux-1`, one Android device (?) | Phoenix-Mesh/phoenix#24               | 10 of 14 scenarios PASS; 2 PARTIAL, 2 NOT VERIFIED                                                                                                                                           |
+| `2026-12-20-validation-01`            | 2026-12-20                  | alverok  | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; Arch Linux kernel 7.3.9-arch1-1; phoenix-research `61a9cfd`                                         | `record/runs/2026-12-linux-validation.md`; Core timeout 12 s (default)                        | `control-1`, `linux-1`                         | Phoenix-Mesh/phoenix-linux-agent#8    | PASS: scenarios 1–3, 5–8, 9a, 10a, 11 steps 1–4. Authentication rejection, registration, execution, timeout and Core-side recovery validated. Task-006 deliberately terminated with SIGKILL. |
+| `2026-12-21-crash-reconciliation-01`  | 2026-12-21                  | alverok  | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Android agent 0.3.0; Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `61a9cfd`                                                     | `record/runs/2026-12-linux-validation.md`; Core timeout 180 s                                 | `control-1`, `linux-1`, `tablet-a5`            | Phoenix-Mesh/phoenix-linux-agent#8    | PASS: scenarios 9b, 10b, 11 on another node, 14. Linux crash reconciled; task recovered successfully on Android; multi-node scheduling validated.                                            |
+| `2026-12-22-linux-matrix-01`          | 2026-12-22                  | alverok  | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; Arch Linux kernel 7.3.9-arch1-1; phoenix-research `61a9cfd`                                         | `record/runs/2026-12-linux-validation.md`; Core timeout 12 s (default)                        | `control-1`, `linux-1`                         | Phoenix-Mesh/phoenix-linux-agent#8    | PASS: scenarios 4, 12, 13. Telemetry cross-check, duplicate task suppression and duplicate result rejection validated.                                                                       |
+| `2026-12-22-interruption-recovery-02` | 2026-12-22                  | alverok  | Core 0.3.0 (`3896962`); Linux agent 0.3.0 (`0c1dcdf`); Android agent 0.3.0; Mosquitto 2.1.2; OpenJDK 21.0.13.1; Arch Linux kernel 7.3.9-arch1-1; phoenix-research `61a9cfd`                    | `record/runs/2026-12-linux-validation.md`; Core timeout 60 s                                  | `control-1`, `linux-1`, `tablet-a5`            | Phoenix-Mesh/phoenix-linux-agent#8    | PASS: scenario 11 step 5 and scenario 14. Task-002 attempt 1 timed out; agent returned, attempt 2 succeeded on Linux. Two-node placement evaluated Linux and Android.                        |
+| `2026-12-22-interruption-recovery-01` | 2026-12-22                  | alverok  | Core 0.3.0; Linux agent 0.3.0; Mosquitto 2.1.2; phoenix-research `61a9cfd`                                                                                                                     | `record/runs/2026-12-linux-validation.md`; 30 s validation hold against the 12 s Core timeout | `control-1`, `linux-1`                         | Phoenix-Mesh/phoenix-linux-agent#8    | DISCARDED: Core gave up before the agent was killed. Retained in the record for experiment history; not cited as validation evidence.                                                        |
+| `2026-12-23-validation-01`            | 2026-12-23                  | alverok  | Core 0.3.0 (`3896962`); Android agent 0.3.0 (after `ca35f84`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `8f707d7`                                                                  | `record/runs/2026-12-android-validation.md`; Core timeout 12 s (default)                      | `control-1`, `tablet-a5`                       | Phoenix-Mesh/phoenix-android-agent#16 | PASS: scenarios 1–10 on the tablet. Its one interruption attempt (task-004) is not cited: the app was not stopped, and all three attempts met the 30 s hold.                                 |
+| `2026-12-23-validation-02`            | 2026-12-23                  | alverok  | Core 0.3.0 (`3896962`); Android agent 0.3.0 (after `ca35f84`, with the Android 17 local network permission); Linux agent 0.3.0; Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `8f707d7` | `record/runs/2026-12-android-validation.md`; Core timeout 12 s (default)                      | `control-1`, `phone-a16`, `linux-1`            | Phoenix-Mesh/phoenix-android-agent#16 | PASS: scenarios 1–14 on the phone, now on Android 17.                                                                                                                                        |
+| `2026-12-23-validation-03`            | 2026-12-23                  | alverok  | Core 0.3.0 (`3896962`); Android agent 0.3.0 (after `ca35f84`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `8f707d7`                                                                  | `record/runs/2026-12-android-validation.md`; Core timeout 12 s (default)                      | `control-1`, `tablet-a5`                       | Phoenix-Mesh/phoenix-android-agent#16 | PASS: scenario 11 on the tablet. Attempt 1 `EXECUTION_TIMEOUT`, attempt 2 completed on the same node.                                                                                        |
+| `2026-12-23-validation-04`            | 2026-12-23                  | alverok  | Core 0.3.0 (`3896962`); Android agent 0.3.0 (after `ca35f84`); Linux agent 0.3.0; Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `8f707d7`                                               | `record/runs/2026-12-android-validation.md`; Core timeout 12 s (default)                      | `control-1`, `tablet-a5`, `linux-1`            | Phoenix-Mesh/phoenix-android-agent#16 | PASS: scenarios 12–14 on the tablet.                                                                                                                                                         |
+| `2026-12-23-validation-05`            | 2026-12-23                  | alverok  | Core 0.3.0 (`3896962`); Android agent 0.3.0 (after `ca35f84`); Mosquitto 2.1.2; OpenJDK 21.0.13.1; phoenix-research `8f707d7`                                                                  | `record/runs/2026-12-android-validation.md`; Core timeout 90 s                                | `control-1`, `tablet-a5`                       | Phoenix-Mesh/phoenix-android-agent#16 | Side run of scenario 11, not cited: recovery missed the 60 s window once (task-002), then succeeded (task-003).                                                                              |
 
 ## Notes
 
@@ -146,3 +151,53 @@ phoenix-linux-agent `docs/mqtt-tls-validation.md` (evidence table). Evidence was
 - `crash-reconciliation`, `linux-matrix` and `interruption-recovery` are not experiment
   names from the list above: all five are `validation` runs. The ids are kept because
   phoenix-linux-agent's runbook cites them.
+
+### `2026-12-23-validation-01` to `-05` (Android validation)
+
+- Raw evidence: `data/raw/<run id>/`. The evidence table of each device is in
+  phoenix-android-agent `docs/mqtt-tls-device-validation.md`.
+- Runs 01, 03 and 04 together cover all 14 scenarios on the tablet; run 02 covers all 14 on
+  the phone in one Core process.
+- The numbers do not follow the clock. In order of time: 01 (02:30–15:11 IST), 05 (from
+  15:12), 03 (from 15:43), 04 (from 15:51), 02 (from 16:39). The operator's folders were named
+  `2026-12-23-android-tablet-01` (01), `-android-tablet-11-timeout90` (05),
+  `-android-tablet-s11-retest` (03) and `-android-tablet-s12-14` (04); consoles and event-log
+  paths inside the files show those names.
+- Session tokens, enrollment tokens and passwords are replaced by `<redacted>` in every log,
+  before archiving. Left out: private keys, captured MQTT messages, an Android system log with
+  other apps' lines, and two screenshots of the tablet's home screen.
+- Not measured: how long heartbeats continue with the screen off, and duplicate suppression
+  across an app restart. The runbook has the procedure for both.
+
+### `2026-12-23-validation-01`
+
+- Scenario 2a was first tried without Wi-Fi (`ENETUNREACH`, 02:48) and repeated at 12:06; only
+  the second counts. A connection refused at 12:22:33 is a mistyped password before 2d.
+- `broker.log` and `broker-messages.log` stayed open until the afternoon, so they also cover
+  the tablet's part of runs 03, 04 and 05.
+- The broker logs a failed TLS connection from 192.168.1.1, the router, every 15 to 25 s. It is
+  not a Phoenix device.
+- Scenario 11, task-004: the app was left running with the 30 s hold against the 12 s timeout.
+  Its heartbeats cleared `DEGRADED`, Core retried on the same device, and the task ended
+  `FAILED` after three attempts. This is Core's documented behaviour, not a device failure.
+
+### `2026-12-23-validation-02`
+
+- Scenario 2c first used an address nothing listens on (`EHOSTUNREACH`); the counted attempt
+  used 192.168.1.45, added to the control node for the test and removed after it.
+- Scenario 9: the first Wi-Fi loss was cut short by an accidental **Disconnect** (17:09:27) and
+  repeated. The complete `DEGRADED`, `OFFLINE`, `ONLINE` course was seen three times: Wi-Fi off,
+  airplane mode, force-stop.
+- `broker.log` was exported from the journal after the run.
+
+### `2026-12-23-validation-04`
+
+- `events.jsonl` holds two Core runs: `128bf709` (5 events, 15:51:20–15:51:29, started and
+  closed at once) and `b1d68a73` (everything cited). Compare node ids within one Core run only.
+- The first replayed result (task-002) does not count for scenario 13: its session token had
+  already been redacted. The replay of task-003 is the evidence.
+
+### `2026-12-23-validation-05`
+
+- Run with a 90 s task timeout on the assumption that scenario 11 needs more than the default
+  12 s. It does not: run 03 passed with the default.
