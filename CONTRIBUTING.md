@@ -27,7 +27,7 @@ ruff check .
 pytest
 ```
 
-Once `tracer/` has its Gradle project, also run `./gradlew -p tracer build`.
+For changes in `tracer/` (Java 21), also run `tracer/gradlew -p tracer build`.
 
 ## Experiment discipline
 
