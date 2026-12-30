@@ -17,6 +17,8 @@ tracer/gradlew -p tracer installDist
 ADDRESS=192.168.1.44 tracer/trace-core.sh traced ~/phoenix-runs/2026-12-24-tracer-spike-02
 ```
 
+If the tracer fails, it ends Core, so that an untraced run cannot pass for a traced one.
+
 Connect an agent, press **D** for each task, wait for `SUCCESS`, quit with **Q**. A run
 without the tracer (`plain`) is the baseline for the slowdown. Check a run before using it:
 
@@ -29,7 +31,10 @@ other way to receive one.
 
 ## Format
 
-`thread,id,source,line,type,info`, as defined in Mohan et al. (2024), section 3.2:
+The layout of a trace exported by JIVE, as described in Mohan et al. (2024), section 3.2: no
+header, and every value quoted, `"thread", "id", "File.java:line", "type", "info"`. For the
+same small Strategy program, the calls, returns, object creations and field writes are the
+same as in JIVE's export, apart from returned values.
 
 | Type | `info` |
 | --- | --- |
@@ -42,14 +47,15 @@ other way to receive one.
 | Method Entered, Method Returned | empty |
 
 `C:2` is the second object of class C seen in the trace, `#n:3` the third invocation of `n`
-on that object. A class without a number is the class itself (static methods and fields).
-`SYSTEM` is any caller outside `com.phoenix`.
+on any object of that class. A class without a number is the class itself (static methods
+and fields). `SYSTEM` is any caller outside `com.phoenix`.
 
 ## What it does not record
 
 - Returned values, only `<void>`, `<value>` or `<exception>`.
 - The text of strings, only `String`: they can hold session tokens and passwords.
 - What is added to a collection. A field that holds a map shows the map, not its entries.
+- Parameters the compiler adds, such as a variable an anonymous class captures.
 - Who created an object that Guice built: the caller is `SYSTEM`.
 - Field reads, local variables and line steps.
 

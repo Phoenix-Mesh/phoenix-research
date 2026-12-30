@@ -28,6 +28,7 @@ public final class Main {
             It waits until the tracer attaches; the tracer waits up to 30 s for the port.""";
 
     private static final long ATTACH_SECONDS = 30;
+    private static final int EXIT_TRACER_FAILED = 70;
 
     private Main() {
     }
@@ -58,6 +59,10 @@ public final class Main {
         try (TraceWriter out = new TraceWriter(file)) {
             new Tracer(vm, prefix, excluded, out).run();
             System.err.println("The traced JVM has ended. Events: " + out.total() + ' ' + out.counts());
+        } catch (Exception | Error failure) {
+            // Core would go on without a tracer and look like a traced run.
+            vm.exit(EXIT_TRACER_FAILED);
+            throw failure;
         }
     }
 

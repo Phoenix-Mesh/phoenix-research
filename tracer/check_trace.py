@@ -64,7 +64,8 @@ def task_times(events: list[dict]) -> list[float]:
 def read_trace(path: Path) -> tuple[Counter, Counter, Counter]:
     types, writes, calls = Counter(), Counter(), Counter()
     with gzip.open(path, "rt", encoding="utf-8", newline="") as file:
-        for row in csv.DictReader(file):
+        columns = ["thread", "id", "source", "type", "info"]
+        for row in csv.DictReader(file, columns, skipinitialspace=True):
             types[row["type"]] += 1
             if row["type"] == "Method Call":
                 info = dict(PAIR.findall(row["info"]))

@@ -23,6 +23,16 @@ public final class Shop {
         }
     }
 
+    enum Season {
+        SUMMER(30);
+
+        final int percent;
+
+        Season(int percent) {
+            this.percent = percent;
+        }
+    }
+
     static Shop current;
 
     private Discount discount;
@@ -35,11 +45,27 @@ public final class Shop {
         return discount.apply(price);
     }
 
+    /** The anonymous class captures {@code amount}: a hidden constructor parameter. */
+    static Discount less(int amount) {
+        return new Discount() {
+            @Override
+            public int apply(int price) {
+                return price - amount;
+            }
+        };
+    }
+
+    static void nothing() {
+    }
+
     public static void main(String[] args) {
+        nothing();
         Shop shop = new Shop();
         current = shop;
         shop.use(new Half());
         shop.sell(10);
+        shop.use(less(Season.SUMMER.percent));
+        shop.sell(20);
         shop.use(new Broken());
         try {
             shop.sell(10);

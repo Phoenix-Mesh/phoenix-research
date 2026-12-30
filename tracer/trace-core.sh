@@ -45,7 +45,7 @@ mkdir -p "$run"
     echo "mode: $mode"
     echo "core: $(git -C "$phoenix" describe --tags --always --dirty)"
     echo "phoenix-research: $(git -C "$tracer" describe --tags --always --dirty)"
-    java -version 2>&1 | head -1
+    java -version 2>&1 | sed -n 1p # not head: closing the pipe early can fail the script
     echo "options:"
     echo "$options"
 } > "$run/run.txt"
@@ -54,8 +54,20 @@ if [[ $mode == traced ]]; then
     # The console redraws several times a second; tracing it would bury the rest.
     JAVA_OPTS='' "$exporter" --out "$run/trace.csv.gz" --exclude 'com.phoenix.tui.*' \
         2> "$run/tracer.log" &
+    exporter_pid=$!
 fi
 JAVA_OPTS=${options//$'\n'/ } "$core" || echo "Core ended with status $?" >&2
-wait
-if [[ $mode == traced ]]; then cat "$run/tracer.log"; fi
+if [[ $mode == traced ]]; then
+    status=0
+    wait "$exporter_pid" || status=$?
+    if ((status != 0)); then
+        # The tracer ended Core, which then could not restore the terminal.
+        stty sane || true
+        printf '\033[?1049l\033[?25h\033[0m\n'
+        cat "$run/tracer.log"
+        echo "THE TRACER FAILED: this is not a traced run. Keep $run and report tracer.log." >&2
+        exit 1
+    fi
+    cat "$run/tracer.log"
+fi
 echo "Run saved in $run"

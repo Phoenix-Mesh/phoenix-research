@@ -23,18 +23,21 @@ class TracerTest {
     void recordsTheRelationsOfAStrategy() throws Exception {
         List<String> trace = trace();
 
-        assertEquals("thread,id,source,line,type,info", trace.get(0));
+        // the layout of a trace exported by JIVE: no header, all quoted
+        assertEquals("\"main\", \"1\", \"SYSTEM\", \"Type Load\", \"class=Shop\"", trace.get(0));
+        assertTrue(trace.stream().anyMatch(row -> row.matches(
+                "\"main\", \"\\d+\", \"Shop\\.java:\\d+\", \"Method Entered\", \"\"")));
         // creation, containment and invocation
-        assertContains(trace, "New Object,object=Shop$Half:1");
-        assertContains(trace, "Field Write,\"context=Shop:1, discount=Shop$Half:1\"");
+        assertContains(trace, "\"New Object\", \"object=Shop$Half:1\"");
+        assertContains(trace, "\"Field Write\", \"context=Shop:1, discount=Shop$Half:1\"");
         assertContains(trace,
-                "Method Call,\"caller=Shop:1#sell:1, target=Shop$Half:1#apply:1\"");
-        assertContains(trace, "Variable Write,\"context=Shop$Half:1#apply:1, price=10\"");
+                "\"Method Call\", \"caller=Shop:1#sell:1, target=Shop$Half:1#apply:1\"");
+        assertContains(trace, "\"Variable Write\", \"context=Shop$Half:1#apply:1, price=10\"");
     }
 
     @Test
     void recordsStaticFieldsWithTheClassAsContainer() throws Exception {
-        assertContains(trace(), "Field Write,\"context=Shop, current=Shop:1\"");
+        assertContains(trace(), "\"Field Write\", \"context=Shop, current=Shop:1\"");
     }
 
     @Test
@@ -42,15 +45,31 @@ class TracerTest {
         List<String> trace = trace();
 
         assertContains(trace,
-                "Method Exit,\"returner=Shop$Broken:1#apply:1, value=<exception>\"");
-        assertEquals(count(trace, ",Method Call,"), count(trace, ",Method Exit,"));
+                "\"Method Exit\", \"returner=Shop$Broken:1#apply:1, value=<exception>\"");
+        assertEquals(count(trace, "\"Method Call\""), count(trace, "\"Method Exit\""));
+    }
+
+    /** The JVM refuses to read the parameters the compiler adds; Core has both kinds. */
+    @Test
+    void leavesOutHiddenConstructorParameters() throws Exception {
+        List<String> trace = trace();
+
+        assertContains(trace, "\"New Object\", \"object=Shop$1:1\"");
+        assertContains(trace, "\"Variable Write\", \"context=Shop$1:1#apply:1, price=20\"");
+        assertContains(trace, "\"Variable Write\", \"context=Shop$Season:1#Shop$Season:1, percent=30\"");
+    }
+
+    /** Entry and return of an empty method are the same instruction. */
+    @Test
+    void closesEmptyMethodsAtOnce() throws Exception {
+        assertContains(trace(), "\"Method Exit\", \"returner=Shop#nothing:1, value=<void>\"");
     }
 
     @Test
     void numbersEventsWithoutGaps() throws Exception {
         List<String> trace = trace();
-        for (int i = 1; i < trace.size(); i++) {
-            assertEquals(String.valueOf(i), trace.get(i).split(",")[1]);
+        for (int i = 0; i < trace.size(); i++) {
+            assertEquals(" \"" + (i + 1) + '"', trace.get(i).split(",")[1]);
         }
     }
 

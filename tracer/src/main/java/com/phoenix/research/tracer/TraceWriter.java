@@ -15,9 +15,9 @@ import java.util.Map;
 import java.util.zip.GZIPOutputStream;
 
 /**
- * Writes events as CSV rows {@code thread,id,source,line,type,info}, the
- * columns of a JIVE trace. This class alone knows the file format. A name
- * ending in {@code .gz} is compressed.
+ * Writes events as JIVE exports them: no header, and rows of the form
+ * {@code "thread", "id", "File.java:line", "type", "info"}. This class alone
+ * knows the file format. A name ending in {@code .gz} is compressed.
  */
 final class TraceWriter implements AutoCloseable {
 
@@ -48,12 +48,11 @@ final class TraceWriter implements AutoCloseable {
             stream = new GZIPOutputStream(stream);
         }
         out = new BufferedWriter(new OutputStreamWriter(stream, StandardCharsets.UTF_8));
-        out.write("thread,id,source,line,type,info\n");
     }
 
     void write(String thread, String source, int line, Type type, String info) throws IOException {
-        out.write(quote(thread) + ',' + ++id + ',' + quote(source) + ','
-                + (line > 0 ? line : "") + ',' + type.label + ',' + quote(info) + '\n');
+        out.write(String.join(", ", quote(thread), quote(Long.toString(++id)),
+                quote(line > 0 ? source + ':' + line : source), quote(type.label), quote(info)) + '\n');
         counts.merge(type, 1L, Long::sum);
     }
 
@@ -66,10 +65,6 @@ final class TraceWriter implements AutoCloseable {
     }
 
     static String quote(String text) {
-        if (text.indexOf(',') < 0 && text.indexOf('"') < 0
-                && text.indexOf('\n') < 0 && text.indexOf('\r') < 0) {
-            return text;
-        }
         return '"' + text.replace("\"", "\"\"").replace("\r", "\\r").replace("\n", "\\n") + '"';
     }
 

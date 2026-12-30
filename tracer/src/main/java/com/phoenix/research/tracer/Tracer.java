@@ -30,7 +30,6 @@ import com.sun.jdi.request.EventRequest;
 import com.sun.jdi.request.EventRequestManager;
 import java.io.IOException;
 import java.util.ArrayDeque;
-import java.util.ArrayList;
 import java.util.Deque;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -43,18 +42,18 @@ import java.util.Set;
  *
  * <p>Objects are named {@code Class:n}, the n-th object of its class seen in
  * the trace, and a method invocation {@code Class:n#method:k}, the k-th
- * invocation of that method on that object. A class itself, the owner of
+ * invocation of that method on any object of the class, as JIVE counts. A class itself, the owner of
  * static methods and fields, is {@code Class}, without a number.
  *
  * <p>A returned value is not recorded, only whether there is one. The exit of
- * a method that throws is not seen; such exits are written with {@code value=<exception>} when the thread is next seen higher
- * on its stack.
+ * a method that throws is not seen; it is written with
+ * {@code value=<exception>} when the thread is next seen higher on its stack.
  */
 final class Tracer {
 
     static final String OUTSIDE = "SYSTEM";
 
-    private enum Stop { ENTRY, ENTRY_AND_LOOP, RETURN }
+    private enum Stop { ENTRY, ENTRY_AND_LOOP, ENTRY_AND_RETURN, RETURN }
 
     private record Invocation(int depth, Method method, String label, String source, int line, String caller,
             String callerSource, int callerLine) {
@@ -62,7 +61,7 @@ final class Tracer {
 
     /** What is fixed for a method: the same for every invocation. */
     private record MethodInfo(boolean constructor, boolean staticMethod, String owner,
-            String name, List<String> arguments, boolean argumentsReadable) {
+            String name, List<LocalVariable> arguments) {
     }
 
     private final VirtualMachine vm;
@@ -148,6 +147,11 @@ final class Tracer {
         for (Method method : type.methods()) {
             if (!method.isAbstract() && !method.isNative() && !skipped(method)) {
                 Bytecode code = Bytecode.of(method.bytecodes());
+                if (code.returns().contains(0)) {
+                    // An empty method. Two breakpoints here would report the return first.
+                    breakAt(method, 0, Stop.ENTRY_AND_RETURN);
+                    continue;
+                }
                 breakAt(method, 0, code.loopsToStart() ? Stop.ENTRY_AND_LOOP : Stop.ENTRY);
                 for (int index : code.returns()) {
                     breakAt(method, index, Stop.RETURN);
@@ -181,6 +185,9 @@ final class Tracer {
                     returned(breakpoint);
                 } else {
                     entered(breakpoint, stop);
+                    if (stop == Stop.ENTRY_AND_RETURN) {
+                        returned(breakpoint);
+                    }
                 }
             } else if (event instanceof ModificationWatchpointEvent write) {
                 fieldWritten(write);
@@ -225,8 +232,9 @@ final class Tracer {
             out.write(threadName, callerSource, callerLine, Type.NEW_OBJECT, "object=" + owner);
         }
 
-        String target = owner + '#' + method.name();
-        String label = target + ':' + invocations.merge(target, 1, Integer::sum);
+        String type = self == null ? owner : shortName(self.referenceType());
+        String label = owner + '#' + method.name() + ':'
+                + invocations.merge(type + '#' + method.name(), 1, Integer::sum);
         stack.push(new Invocation(depth, at.method(), label, source(at), at.lineNumber(), caller, callerSource, callerLine));
 
         out.write(threadName, callerSource, callerLine, Type.METHOD_CALL,
@@ -237,14 +245,13 @@ final class Tracer {
 
     private void arguments(String threadName, StackFrame frame, MethodInfo method, String label, Location at)
             throws IOException {
-        if (!method.argumentsReadable()) {
+        if (method.arguments().isEmpty()) {
             return;
         }
-        List<Value> values = frame.getArgumentValues();
-        for (int i = 0; i < values.size(); i++) {
-            String name = i < method.arguments().size() ? method.arguments().get(i) : "arg" + i;
+        Map<LocalVariable, Value> values = frame.getValues(method.arguments());
+        for (LocalVariable argument : method.arguments()) {
             out.write(threadName, source(at), at.lineNumber(), Type.VARIABLE_WRITE,
-                    "context=" + label + ", " + name + '=' + describe(values.get(i)));
+                    "context=" + label + ", " + argument.name() + '=' + describe(values.get(argument)));
         }
     }
 
@@ -252,22 +259,20 @@ final class Tracer {
         return methods.computeIfAbsent(method, m -> {
             ReferenceType type = m.declaringType();
             boolean constructor = m.isConstructor();
-            boolean isEnum = type instanceof ClassType c && c.isEnum();
             return new MethodInfo(constructor, m.isStatic(), shortName(type),
-                    constructor ? shortName(type) : m.name(), argumentNames(m),
-                    // The JVM refuses the hidden parameters of enum constructors.
-                    !m.argumentTypeNames().isEmpty() && !(constructor && isEnum));
+                    constructor ? shortName(type) : m.name(), arguments(m));
         });
     }
 
-    /** Empty if the class was compiled without names; hidden parameters have none. */
-    private static List<String> argumentNames(Method method) {
+    /**
+     * The parameters written in the source. The compiler adds hidden ones, for
+     * the variables an anonymous class captures and for enum constants. They
+     * have no name, and the JVM refuses to read them (JDWP error 35), so
+     * StackFrame#getArgumentValues, which asks for all, cannot be used.
+     */
+    private static List<LocalVariable> arguments(Method method) {
         try {
-            List<String> names = new ArrayList<>();
-            for (LocalVariable argument : method.arguments()) {
-                names.add(argument.name());
-            }
-            return names;
+            return method.arguments();
         } catch (AbsentInformationException compiledWithoutNames) {
             return List.of();
         }
