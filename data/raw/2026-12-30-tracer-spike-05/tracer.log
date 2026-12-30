@@ -1,0 +1,2 @@
+Tracing com.phoenix.* in OpenJDK 64-Bit Server VM 21.0.13.1 to /home/alverok/phoenix-runs/2026-12-30-tracer-spike-05/trace.csv.gz
+The traced JVM has ended. Events: 256764 {TYPE_LOAD=167, NEW_OBJECT=1525, METHOD_CALL=60871, METHOD_ENTERED=60871, METHOD_EXIT=60871, METHOD_RETURNED=60871, VARIABLE_WRITE=7754, FIELD_WRITE=3834}

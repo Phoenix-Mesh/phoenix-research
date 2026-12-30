@@ -59,8 +59,8 @@ mode.
 
 | Metric | Experiments | Unit | Method | Today | Provided by |
 | --- | --- | --- | --- | --- | --- |
-| Trace size | patterns | MB per task | `du -b` of the trace of a run, divided by tasks completed | ❌ | tracer-spike |
-| Tracing slowdown | patterns | × | End-to-end time of the same run with and without the tracer attached | ❌ | tracer-spike; headless |
+| Trace size | patterns | events and MB per task | `tracer/check_trace.py`, both with and without thread `main`: the console reads Core's state at every redraw, so the full size grows with the time Core is open | ✅ | — |
+| Tracing slowdown | patterns | × | `tracer/check_trace.py`: median `task.submitted` → `task.finished` of a traced run, divided by that of a plain run with the same tasks | ✅ | — |
 | Analysis time | patterns | s | `/usr/bin/time -v` around the pipeline | ❌ | pattern pipeline (trace-validation milestone) |
 | Precision and recall per pattern role | patterns | % | Detected roles against the independently annotated ground truth | ❌ | pattern pipeline and ground truth (trace-validation milestone) |
 
