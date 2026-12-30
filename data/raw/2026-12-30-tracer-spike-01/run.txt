@@ -1,0 +1,13 @@
+mode: plain
+core: v0.3.0-17-g3896962
+phoenix-research: cb421c9-dirty
+openjdk version "21.0.13.1" 2026-11-17
+options:
+-Dphoenix.advertiseAddress=192.168.1.47
+-Dphoenix.mqtt.url=tcp://127.0.0.1:1883
+-Dphoenix.mqtt.username=phoenix-core
+-Dphoenix.mqtt.passwordFile=/home/alverok/.phoenix/core-broker-password
+-Dphoenix.mqtt.enrollmentTokenFile=/home/alverok/.phoenix/enrollment-token
+-Dphoenix.taskTimeoutSeconds=60
+-Dphoenix.eventLog=/home/alverok/phoenix-runs/2026-12-30-tracer-spike-01/events.jsonl
+-Dphoenix.eventLog.heartbeatEvery=1

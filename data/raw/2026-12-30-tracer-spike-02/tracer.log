@@ -1,0 +1,9 @@
+Tracing com.phoenix.* in OpenJDK 64-Bit Server VM 21.0.13.1 to /home/alverok/phoenix-runs/2026-12-30-tracer-spike-02/trace.csv.gz
+Exception in thread "main" com.sun.jdi.InternalException: Unexpected JDWP Error: 35
+	at jdk.jdi/com.sun.tools.jdi.JDWPException.toJDIException(JDWPException.java:80)
+	at jdk.jdi/com.sun.tools.jdi.StackFrameImpl.getArgumentValues(StackFrameImpl.java:371)
+	at com.phoenix.research.tracer.Tracer.arguments(Tracer.java:243)
+	at com.phoenix.research.tracer.Tracer.entered(Tracer.java:235)
+	at com.phoenix.research.tracer.Tracer.handle(Tracer.java:183)
+	at com.phoenix.research.tracer.Tracer.run(Tracer.java:102)
+	at com.phoenix.research.tracer.Main.main(Main.java:59)

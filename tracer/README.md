@@ -27,7 +27,9 @@ python tracer/check_trace.py ~/phoenix-runs/<traced run> ~/phoenix-runs/<plain r
 ```
 
 Core must run with its console: tasks are submitted with a key, and a headless Core has no
-other way to receive one.
+other way to receive one. The console flickers while traced; the results are not affected.
+
+Which tracer was chosen, and the limits of its traces: [DECISION.md](DECISION.md).
 
 ## Format
 

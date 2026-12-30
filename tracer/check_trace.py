@@ -61,19 +61,21 @@ def task_times(events: list[dict]) -> list[float]:
     ]
 
 
-def read_trace(path: Path) -> tuple[Counter, Counter, Counter]:
+def read_trace(path: Path) -> tuple[Counter, Counter, Counter, int]:
     types, writes, calls = Counter(), Counter(), Counter()
+    on_main = 0
     with gzip.open(path, "rt", encoding="utf-8", newline="") as file:
         columns = ["thread", "id", "source", "type", "info"]
         for row in csv.DictReader(file, columns, skipinitialspace=True):
             types[row["type"]] += 1
+            on_main += row["thread"] == "main"
             if row["type"] == "Method Call":
                 info = dict(PAIR.findall(row["info"]))
                 calls[class_of(info["caller"]), without_numbers(info["target"])] += 1
             elif row["type"] == "Field Write":
                 context, field = PAIR.findall(row["info"])[:2]
                 writes[class_of(context[1]), field[0], class_of(field[1])] += 1
-    return types, writes, calls
+    return types, writes, calls, on_main
 
 
 def main() -> int:
@@ -83,7 +85,7 @@ def main() -> int:
     folder = Path(sys.argv[1]).expanduser()
     trace = folder / "trace.csv.gz"
     events = events_of(folder)
-    types, writes, calls = read_trace(trace)
+    types, writes, calls, on_main = read_trace(trace)
 
     ok = True
 
@@ -113,12 +115,20 @@ def main() -> int:
 
     size = trace.stat().st_size
     with gzip.open(trace, "rb") as file:
-        raw = sum(len(block) for block in iter(lambda: file.read(1 << 20), b""))
+        lines = [(len(line), line.startswith(b'"main",')) for line in file]
+    raw = sum(length for length, _ in lines)
+    raw_main = sum(length for length, main_thread in lines if main_thread)
     print("\nSize")
     print(f"  {types.total()} events: {dict(types)}")
     print(f"  {raw / 1e6:.2f} MB of CSV, {size / 1e6:.2f} MB compressed")
     if submitted:
         print(f"  per task: {types.total() / submitted:.0f} events, {raw / 1e6 / submitted:.3f} MB")
+        # The console reads Core's state at every redraw, on thread main.
+        print(
+            f"  per task without thread main (startup, console): "
+            f"{(types.total() - on_main) / submitted:.0f} events, "
+            f"{(raw - raw_main) / 1e6 / submitted:.3f} MB"
+        )
 
     if succeeded:
         median = statistics.median(succeeded)
